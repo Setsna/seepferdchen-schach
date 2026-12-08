@@ -49,7 +49,7 @@ body {
   display: flex;
   flex-direction: column;
   background: linear-gradient(180deg, #e6f2ef 0%, #a9d4e1 45%, #3f86a8 85%, #12425f 100%);
-  background-color: var(--tiefe);
+  background-color: #a9d4e1;          /* Mitte des Verlaufs, falls der Verlauf nicht greift */
   touch-action: manipulation;          /* kein Doppeltipp-Zoom */
   -webkit-user-select: none;
   user-select: none;
