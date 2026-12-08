@@ -1,8 +1,9 @@
-// Modus „Zu zweit“: zwei Kinder an einem iPad.
-// Etappe 1: normales Brett. Tischmodus (gedrehte Figuren, doppelte Statuszeile) folgt in Etappe 2.
+// Modus „Zu zweit“ im Tischmodus: Das iPad liegt flach zwischen zwei Kindern.
+// Weiß sitzt unten, Schwarz oben. Schwarze Figuren und die obere Spielerleiste
+// sind um 180° gedreht, damit beide alles richtig herum sehen.
 import { Game } from '../game.js';
 import { Board, fitBoard } from '../board.js';
-import { t, onLangChange } from '../i18n.js';
+import { t, onLangChange, toggleLang } from '../i18n.js';
 import { confirmDialog, choosePromotion, showEnd } from '../ui.js';
 
 const END_KEYS = {
@@ -11,6 +12,8 @@ const END_KEYS = {
   fifty: 'end.fiftyMoves',
   material: 'end.material',
 };
+const SIDES = ['w', 'b'];
+const other = (c) => (c === 'w' ? 'b' : 'w');
 
 export class TwoPlayerMode {
   constructor(screen, { goHome }) {
@@ -19,11 +22,16 @@ export class TwoPlayerMode {
     this.game = new Game();
     this.busy = false; // während eines Dialogs keine Eingaben
 
-    this.statusEl = screen.querySelector('[data-role="status"]');
-    this.capturedEls = {
-      w: screen.querySelector('[data-role="captured-w"]'),
-      b: screen.querySelector('[data-role="captured-b"]'),
-    };
+    this.panels = {};
+    for (const side of SIDES) {
+      const panel = screen.querySelector(`.player-panel[data-side="${side}"]`);
+      this.panels[side] = {
+        el: panel,
+        status: panel.querySelector('[data-role="status"]'),
+        captured: panel.querySelector('[data-role="captured"]'),
+        undo: panel.querySelector('[data-action="undo"]'),
+      };
+    }
 
     this.board = new Board(screen.querySelector('[data-role="board"]'), {
       getPiece: (sq) => this.game.pieceAt(sq),
@@ -35,11 +43,20 @@ export class TwoPlayerMode {
       getTargets: (sq) => this.game.movesFrom(sq).map((m) => ({ to: m.to, captured: !!m.captured })),
       onMove: (from, to) => this.tryMove(from, to),
     });
-
+    this.board.setTable(true);
     fitBoard(screen.querySelector('.game-board-area'), this.board.el);
 
-    screen.querySelector('[data-action="new"]').addEventListener('click', () => this.askNewGame());
-    screen.querySelector('[data-action="undo"]').addEventListener('click', () => this.undo());
+    // Ein Klick-Handler für alle Buttons beider Spielerleisten
+    screen.addEventListener('click', (e) => {
+      const btn = e.target.closest('.player-panel [data-action]');
+      if (!btn || btn.disabled) return;
+      const side = btn.closest('.player-panel').dataset.side;
+      const action = btn.dataset.action;
+      if (action === 'new') this.askNewGame(side);
+      else if (action === 'undo') this.undo();
+      else if (action === 'home') this.goHome(false, side);
+      else if (action === 'lang') toggleLang();
+    });
 
     onLangChange(() => this.refresh());
     this.refresh();
@@ -57,11 +74,11 @@ export class TwoPlayerMode {
     this.refresh();
   }
 
-  async askNewGame() {
+  async askNewGame(side) {
     if (this.busy) return;
     if (this.hasProgress()) {
       this.busy = true;
-      const ok = await confirmDialog('confirm.newGame');
+      const ok = await confirmDialog('confirm.newGame', side);
       this.busy = false;
       if (!ok) return;
     }
@@ -79,9 +96,10 @@ export class TwoPlayerMode {
 
   async tryMove(from, to) {
     let promotion;
+    const mover = this.game.turn();
     if (this.game.needsPromotion(from, to)) {
       this.busy = true;
-      promotion = await choosePromotion(this.game.turn());
+      promotion = await choosePromotion(mover, mover);
       this.busy = false;
     }
     const move = this.game.move(from, to, promotion);
@@ -96,13 +114,10 @@ export class TwoPlayerMode {
 
   async announceEnd(st) {
     this.board.setLocked(true);
-    let choice;
     this.busy = true;
-    if (st.result === 'mate') {
-      choice = await showEnd(st.winner === 'w' ? 'end.mateWhite' : 'end.mateBlack');
-    } else {
-      choice = await showEnd('end.draw.title', END_KEYS[st.result]);
-    }
+    const choice = st.result === 'mate'
+      ? await showEnd(st.winner === 'w' ? 'end.mateWhite' : 'end.mateBlack', null, 'both')
+      : await showEnd('end.draw.title', END_KEYS[st.result], 'both');
     this.busy = false;
     if (choice === 'new') this.newGame();
     else if (choice === 'home') this.goHome(true);
@@ -114,36 +129,45 @@ export class TwoPlayerMode {
     this.board.setLastMove(this.game.lastMove());
     this.board.setCheck(st.inCheck ? this.game.kingSquare(st.turn) : null);
     this.board.render();
-    this.renderStatus(st);
-    this.renderCaptured();
-    this.screen.querySelector('[data-action="undo"]').disabled = this.game.moveCount() === 0;
+    const cap = this.game.captured();
+    for (const side of SIDES) {
+      this.renderStatus(side, st);
+      // Jede Seite sieht bei sich die Figuren, die sie geschlagen hat
+      this.renderCaptured(this.panels[side].captured, other(side), cap[other(side)]);
+      this.panels[side].undo.disabled = this.game.moveCount() === 0;
+    }
   }
 
-  renderStatus(st) {
-    const el = this.statusEl;
-    el.classList.toggle('is-check', st.inCheck && !st.over);
-    el.dataset.turn = st.turn;
+  renderStatus(side, st) {
+    const el = this.panels[side].status;
+    const panel = this.panels[side].el;
+    const myTurn = !st.over && st.turn === side;
+    panel.classList.toggle('is-turn', myTurn);
+    el.classList.toggle('is-check', myTurn && st.inCheck);
     if (st.over) {
-      if (st.result === 'mate') el.textContent = t(st.winner === 'w' ? 'end.mateWhite' : 'end.mateBlack');
-      else el.textContent = t('end.draw.title');
+      if (st.result === 'mate') {
+        el.textContent = st.winner === side
+          ? t('end.youWin')
+          : t(st.winner === 'w' ? 'end.mateWhite' : 'end.mateBlack');
+      } else {
+        el.textContent = t('end.draw.title');
+      }
       return;
     }
-    const turnText = t(st.turn === 'w' ? 'turn.white' : 'turn.black');
-    el.textContent = st.inCheck ? `${t('status.check')} ${turnText}` : turnText;
+    if (myTurn) {
+      el.textContent = st.inCheck ? `${t('status.check')} ${t('turn.you')}` : t('turn.you');
+    } else {
+      el.textContent = t(st.turn === 'w' ? 'turn.white' : 'turn.black');
+    }
   }
 
-  renderCaptured() {
-    const cap = this.game.captured();
-    for (const color of ['w', 'b']) {
-      const box = this.capturedEls[color];
-      if (!box) continue;
-      box.replaceChildren(...cap[color].map((type) => {
-        const img = document.createElement('img');
-        img.src = `./img/pieces/${color}${type.toUpperCase()}.svg`;
-        img.alt = t('piece.' + type);
-        img.draggable = false;
-        return img;
-      }));
-    }
+  renderCaptured(box, color, types) {
+    box.replaceChildren(...types.map((type) => {
+      const img = document.createElement('img');
+      img.src = `./img/pieces/${color}${type.toUpperCase()}.svg`;
+      img.alt = t('piece.' + type);
+      img.draggable = false;
+      return img;
+    }));
   }
 }

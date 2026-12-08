@@ -95,6 +95,9 @@ export class Board {
 
   flip() { this.setOrientation(this.orientation === 'w' ? 'b' : 'w'); }
 
+  /** Tischmodus: schwarze Figuren um 180° gedreht, keine Koordinaten (stünden für eine Seite kopf) */
+  setTable(on) { this.el.classList.toggle('table', on); }
+
   setLastMove(move) { this.lastMove = move ? { from: move.from, to: move.to } : null; }
   setCheck(square) { this.checkSquare = square; }
   setLocked(v) { this.locked = v; if (v) this.clearSelection(); }

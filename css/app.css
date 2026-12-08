@@ -174,12 +174,17 @@ main {
   .tile { min-height: 110px; }
 }
 
-/* ---------- Spielbildschirm ---------- */
-.screen-game {
+/* ---------- Spielbildschirm „Zu zweit“ (Tischmodus) ----------
+   iPad liegt flach: Schwarz sitzt oben, Weiß unten.
+   Hochkant: Leiste Schwarz (gedreht) – Brett – Leiste Weiß.
+   Quer: Leiste Schwarz links (gedreht) – Brett – Leiste Weiß rechts. */
+body[data-screen="two"] .topbar { display: none; }
+
+.screen-table {
   display: flex;
-  flex-direction: column;   /* hochkant: Brett oben, Bedienung unten */
-  gap: var(--gap);
-  padding: 4px 16px 16px;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 16px;
 }
 .game-board-area {
   flex: 1;
@@ -189,42 +194,64 @@ main {
   align-items: center;
   justify-content: center;
 }
-.game-panel {
+.player-panel {
   flex: none;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;
+  justify-content: flex-end;   /* nach dem Drehen: Inhalt jeweils am Rand des Kindes */
+  gap: 8px;
 }
-@media (orientation: landscape) {
-  .screen-game { flex-direction: row; padding: 4px 16px 16px; }
-  .game-panel { width: clamp(220px, 28vw, 320px); justify-content: center; }
-  .controls { flex-direction: column; width: 100%; }
-  .controls .btn { width: 100%; }
+.player-panel[data-side="b"] { transform: rotate(180deg); }
+
+.panel-head { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.side-label {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 48px;
+  padding: 4px 16px 4px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--navy);
 }
+.side-label img { width: 34px; height: 34px; }
 
 /* Statuszeile */
 .status {
   margin: 0;
-  min-height: 52px;
-  padding: 10px 22px;
+  min-height: 48px;
+  padding: 8px 20px;
   border-radius: 999px;
-  background: var(--panel);
-  font-size: 22px;
+  background: rgba(255, 255, 255, 0.6);
+  color: var(--navy-weich);
+  font-size: 20px;
   font-weight: 700;
   text-align: center;
   display: flex;
   align-items: center;
   justify-content: center;
 }
-.status.is-check { color: var(--weiss); background: var(--check); }
+.player-panel.is-turn .status { background: var(--navy); color: var(--weiss); font-size: 24px; }
+.player-panel .status.is-check { background: var(--check); color: var(--weiss); }
 
-.controls { display: flex; gap: var(--gap); flex-wrap: wrap; justify-content: center; }
+.controls { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.player-panel .btn { font-size: 18px; min-height: 48px; padding: 0 14px; }
 
 /* Geschlagene Figuren (dezent) */
-.captured { display: flex; flex-direction: column; gap: 2px; min-height: 64px; }
-.captured-row { display: flex; flex-wrap: wrap; justify-content: center; min-height: 30px; }
-.captured-row img { width: 30px; height: 30px; opacity: 0.85; }
+.captured-row { display: flex; flex-wrap: wrap; justify-content: center; min-height: 28px; }
+.captured-row img { width: 28px; height: 28px; opacity: 0.85; }
+
+@media (orientation: landscape) {
+  .screen-table { flex-direction: row; padding: 12px; }
+  .player-panel { width: clamp(170px, 17vw, 230px); }
+  .player-panel .controls { flex-direction: column; width: 100%; }
+  .player-panel .btn { width: 100%; }
+  .panel-head { flex-direction: column; }
+}
 
 /* ---------- Brett ---------- */
 .board {
@@ -266,7 +293,10 @@ main {
   background: radial-gradient(circle, rgba(214, 69, 61, 0.95) 0%, rgba(214, 69, 61, 0.65) 45%, rgba(214, 69, 61, 0) 75%);
 }
 .sq.selected { box-shadow: inset 0 0 0 5px var(--navy); }
-.sq.selected .piece { transform: scale(1.06); }
+.sq.selected .piece { scale: 1.06; }
+/* Tischmodus: schwarze Figuren für das Kind gegenüber aufrecht, keine Koordinaten */
+.board.table .sq[data-color="b"] .piece { rotate: 180deg; }
+.board.table .coord { display: none; }
 
 /* Legales Ziel: Punkt auf leerem Feld, Ring auf Schlagfeld */
 .sq.target::after {
@@ -311,9 +341,9 @@ main {
 /* „Geht nicht“: kurzes Wackeln */
 .sq.nudge .piece { animation: nudge 0.35s ease-in-out; }
 @keyframes nudge {
-  0%, 100% { transform: translateX(0); }
-  25% { transform: translateX(-6%); }
-  75% { transform: translateX(6%); }
+  0%, 100% { translate: 0 0; }
+  25% { translate: -6% 0; }
+  75% { translate: 6% 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .sq.nudge .piece { animation: none; opacity: 0.6; }
@@ -328,9 +358,13 @@ main {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-direction: column;
+  gap: 24px;
   padding: 24px;
   background: rgba(10, 52, 84, 0.55);
 }
+.overlay[data-facing="both"] { justify-content: space-around; }
+.dialog-rotated { transform: rotate(180deg); }
 .dialog {
   background: var(--weiss);
   border-radius: 28px;

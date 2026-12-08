@@ -1,26 +1,45 @@
 // Overlays: Rückfrage, Bauernumwandlung, Spielende.
 // Ein Overlay zur Zeit. Beim Sprachwechsel wird der Inhalt neu gezeichnet.
+//
+// facing: wer das Overlay lesen soll (Tischmodus, iPad liegt flach zwischen zwei Kindern)
+//   'w'    → normal (Weiß sitzt unten)
+//   'b'    → um 180° gedreht (Schwarz sitzt oben)
+//   'both' → zweimal: oben gedreht für Schwarz, unten normal für Weiß
 import { t, onLangChange } from './i18n.js';
 
 const layer = () => document.getElementById('overlay');
-let current = null; // { render: () => void, resolve }
+let current = null; // { render, resolve }
 
 onLangChange(() => { if (current) current.render(); });
 
-function open(render, resolve) {
+function open(buildCard, facing, resolve) {
+  const render = () => {
+    const el = layer();
+    el.replaceChildren();
+    el.dataset.facing = facing;
+    if (facing === 'both') {
+      const top = buildCard();
+      top.classList.add('dialog-rotated');
+      el.append(top, buildCard());
+    } else {
+      const c = buildCard();
+      if (facing === 'b') c.classList.add('dialog-rotated');
+      el.append(c);
+    }
+  };
   current = { render, resolve };
-  const el = layer();
-  el.hidden = false;
+  layer().hidden = false;
   render();
-  // Fokus auf den ersten Button (Tastatur / VoiceOver)
-  const btn = el.querySelector('button');
+  // Fokus auf einen Button im (unteren bzw. einzigen) Dialog – Tastatur / VoiceOver
+  const cards = layer().querySelectorAll('.dialog');
+  const btn = cards[cards.length - 1]?.querySelector('button');
   if (btn) btn.focus({ preventScroll: true });
 }
 
 function close(value) {
   const el = layer();
   el.hidden = true;
-  el.innerHTML = '';
+  el.replaceChildren();
   const c = current;
   current = null;
   if (c) c.resolve(value);
@@ -46,28 +65,29 @@ function card(...children) {
   return box;
 }
 
+function para(cls, key) {
+  const p = document.createElement('p');
+  p.className = cls;
+  p.textContent = t(key);
+  return p;
+}
+
 /** Ja/Nein-Rückfrage. Löst mit true/false auf. */
-export function confirmDialog(textKey) {
+export function confirmDialog(textKey, facing = 'w') {
   return new Promise((resolve) => {
     open(() => {
-      const p = document.createElement('p');
-      p.className = 'dialog-text';
-      p.textContent = t(textKey);
       const row = document.createElement('div');
       row.className = 'dialog-buttons';
       row.append(button('confirm.no', false, 'btn-secondary'), button('confirm.yes', true, 'btn-primary'));
-      layer().replaceChildren(card(p, row));
-    }, resolve);
+      return card(para('dialog-text', textKey), row);
+    }, facing, resolve);
   });
 }
 
 /** Bauernumwandlung: vier große Figuren. Löst mit 'q'|'r'|'b'|'n' auf. */
-export function choosePromotion(color) {
+export function choosePromotion(color, facing = 'w') {
   return new Promise((resolve) => {
     open(() => {
-      const h = document.createElement('p');
-      h.className = 'dialog-title';
-      h.textContent = t('promo.choose');
       const row = document.createElement('div');
       row.className = 'promo-row';
       for (const type of ['q', 'r', 'b', 'n']) {
@@ -85,8 +105,8 @@ export function choosePromotion(color) {
         b.addEventListener('click', () => close(type));
         row.appendChild(b);
       }
-      layer().replaceChildren(card(h, row));
-    }, resolve);
+      return card(para('dialog-title', 'promo.choose'), row);
+    }, facing, resolve);
   });
 }
 
@@ -94,19 +114,11 @@ export function choosePromotion(color) {
  * Spielende. titleKey/textKey: i18n-Schlüssel (textKey optional).
  * Löst mit 'new' | 'home' | 'view' auf.
  */
-export function showEnd(titleKey, textKey) {
+export function showEnd(titleKey, textKey, facing = 'w') {
   return new Promise((resolve) => {
     open(() => {
-      const h = document.createElement('p');
-      h.className = 'dialog-title';
-      h.textContent = t(titleKey);
-      const parts = [h];
-      if (textKey) {
-        const p = document.createElement('p');
-        p.className = 'dialog-text';
-        p.textContent = t(textKey);
-        parts.push(p);
-      }
+      const parts = [para('dialog-title', titleKey)];
+      if (textKey) parts.push(para('dialog-text', textKey));
       const row = document.createElement('div');
       row.className = 'dialog-buttons';
       row.append(
@@ -115,7 +127,7 @@ export function showEnd(titleKey, textKey) {
         button('btn.newGame', 'new', 'btn-primary'),
       );
       parts.push(row);
-      layer().replaceChildren(card(...parts));
-    }, resolve);
+      return card(...parts);
+    }, facing, resolve);
   });
 }

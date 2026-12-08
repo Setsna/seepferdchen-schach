@@ -10,7 +10,7 @@ const screens = {
   start: document.getElementById('screen-start'),
   two: document.getElementById('screen-two'),
 };
-const homeBtn = document.querySelector('[data-action="home"]');
+const homeBtn = document.querySelector('.topbar [data-action="home"]');
 let currentMode = null;
 let twoPlayer = null;
 
@@ -20,17 +20,18 @@ function show(name) {
   document.body.dataset.screen = name;
 }
 
-async function goHome(force = false) {
+/** force: ohne Rückfrage. facing: Blickrichtung der Rückfrage im Tischmodus ('w' | 'b'). */
+async function goHome(force = false, facing = 'w') {
   if (isOpen() && !force) return;
   if (!force && currentMode && currentMode.hasProgress()) {
-    const ok = await confirmDialog('confirm.home');
+    const ok = await confirmDialog('confirm.home', facing);
     if (!ok) return;
   }
   currentMode = null;
   show('start');
 }
 
-document.querySelector('[data-action="lang"]').addEventListener('click', toggleLang);
+document.querySelector('.topbar [data-action="lang"]').addEventListener('click', toggleLang);
 homeBtn.addEventListener('click', () => goHome());
 
 document.querySelector('[data-go="two"]').addEventListener('click', () => {
@@ -45,9 +46,10 @@ for (const type of ['gesturestart', 'gesturechange', 'gestureend']) {
   document.addEventListener(type, (e) => e.preventDefault(), { passive: false });
 }
 document.addEventListener('contextmenu', (e) => e.preventDefault());
-// Kein Scrollen/Bouncen, wenn auf dem Brett gewischt wird
-document.addEventListener('touchmove', (e) => {
-  if (e.target.closest('.board')) e.preventDefault();
-}, { passive: false });
+document.addEventListener('dblclick', (e) => e.preventDefault(), { passive: false });
+document.addEventListener('selectstart', (e) => e.preventDefault());
+document.addEventListener('dragstart', (e) => e.preventDefault());
+// Die Seite scrollt nie: Wischen (auch mit zwei Fingern) wird überall abgefangen
+document.addEventListener('touchmove', (e) => e.preventDefault(), { passive: false });
 
 show('start');
