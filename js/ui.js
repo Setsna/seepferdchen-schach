@@ -5,7 +5,7 @@
 //   'w'    → normal (Weiß sitzt unten)
 //   'b'    → um 180° gedreht (Schwarz sitzt oben)
 //   'both' → zweimal: oben gedreht für Schwarz, unten normal für Weiß
-import { t, onLangChange } from './i18n.js';
+import { t, onLangChange } from './i18n.js?v=3';
 
 const layer = () => document.getElementById('overlay');
 let current = null; // { render, resolve }

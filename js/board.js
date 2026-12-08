@@ -1,6 +1,6 @@
 // Brett zeichnen und Eingabe (Tippen-Tippen). Kennt keine Schachregeln,
 // fragt sie über die übergebenen Funktionen ab.
-import { squareLabel, t } from './i18n.js';
+import { squareLabel, t } from './i18n.js?v=3';
 
 const FILES = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
 const PIECE_SRC = (p) => `./img/pieces/${p.color}${p.type.toUpperCase()}.svg`;

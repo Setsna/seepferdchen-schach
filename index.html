@@ -7,8 +7,20 @@
   <meta name="theme-color" content="#0e2f45">
   <meta name="format-detection" content="telephone=no">
   <title>Seepferdchen-Schach</title>
-  <link rel="stylesheet" href="./css/app.css?v=2">
-  <script type="module" src="./js/main.js?v=2"></script>
+  <link rel="preload" href="fonts/andika-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/andika-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/app.css?v=3">
+  <!-- Vorlade-Liste: das Start-Modul und jedes Modul, das es direkt oder indirekt importiert.
+       Adresse genau wie in der Import-Zeile, auch ?v=N. Kommt ein Import dazu oder fällt einer weg: hier mit ändern.
+       Prüfen (im Projektordner): py ..\Ladezeiten\tools\vorladeliste.py pruefen repo -->
+  <link rel="modulepreload" href="js/main.js?v=3">
+  <link rel="modulepreload" href="js/i18n.js?v=3">
+  <link rel="modulepreload" href="js/ui.js?v=3">
+  <link rel="modulepreload" href="js/modes/twoPlayer.js?v=3">
+  <link rel="modulepreload" href="js/game.js?v=3">
+  <link rel="modulepreload" href="js/board.js?v=3">
+  <link rel="modulepreload" href="vendor/chess.js?v=3">
+  <script type="module" src="js/main.js?v=3"></script>
 </head>
 <body data-screen="start">
   <header class="topbar">

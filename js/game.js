@@ -1,6 +1,6 @@
 // Spiel-Logik: dünne Hülle um chess.js.
 // Kein DOM hier drin, damit die Datei auch in Node getestet werden kann.
-import { Chess } from '../vendor/chess.js';
+import { Chess } from '../vendor/chess.js?v=3';
 
 export class Game {
   constructor(fen) {

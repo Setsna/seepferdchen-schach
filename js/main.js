@@ -1,7 +1,7 @@
 // Start der App: Sprache, Navigation zwischen den Bildschirmen, Gestensperre.
-import { initLang, applyStatic, toggleLang } from './i18n.js';
-import { confirmDialog, isOpen } from './ui.js';
-import { TwoPlayerMode } from './modes/twoPlayer.js';
+import { initLang, applyStatic, toggleLang } from './i18n.js?v=3';
+import { confirmDialog, isOpen } from './ui.js?v=3';
+import { TwoPlayerMode } from './modes/twoPlayer.js?v=3';
 
 initLang();
 applyStatic();
