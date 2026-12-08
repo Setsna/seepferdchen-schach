@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0e2f45">
+  <meta name="format-detection" content="telephone=no">
+  <title>Seepferdchen-Schach</title>
+  <link rel="stylesheet" href="./css/app.css?v=1">
+  <script type="module" src="./js/main.js?v=1"></script>
+</head>
+<body data-screen="start">
+  <header class="topbar">
+    <button type="button" class="btn btn-ghost" data-action="home" hidden>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.8V20h13V9.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span data-i18n="btn.home">Start</span>
+    </button>
+    <p class="wordmark" data-i18n="app.name">Seepferdchen-Schach</p>
+    <button type="button" class="btn btn-ghost btn-lang" data-action="lang" data-i18n-aria="btn.lang.aria">
+      <span data-i18n="btn.lang">English</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Startbildschirm -->
+    <section id="screen-start" class="screen screen-start">
+      <h1 class="tagline" data-i18n="app.tagline">Was möchtest du spielen?</h1>
+      <div class="tiles">
+        <button type="button" class="tile" data-go="computer" disabled>
+          <span class="tile-title" data-i18n="menu.vsComputer">Gegen den Computer</span>
+          <span class="tile-sub" data-i18n="menu.vsComputer.sub"></span>
+          <span class="tile-soon" data-i18n="menu.soon">Kommt bald</span>
+        </button>
+        <button type="button" class="tile" data-go="two">
+          <span class="tile-title" data-i18n="menu.twoPlayer">Zu zweit</span>
+          <span class="tile-sub" data-i18n="menu.twoPlayer.sub"></span>
+        </button>
+        <button type="button" class="tile" data-go="puzzles" disabled>
+          <span class="tile-title" data-i18n="menu.puzzles">Rätsel</span>
+          <span class="tile-sub" data-i18n="menu.puzzles.sub"></span>
+          <span class="tile-soon" data-i18n="menu.soon">Kommt bald</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Zu zweit -->
+    <section id="screen-two" class="screen screen-game" hidden>
+      <div class="game-board-area">
+        <div class="board-wrap" data-role="board-wrap">
+          <div data-role="board"></div>
+        </div>
+      </div>
+      <aside class="game-panel">
+        <p class="status" data-role="status" role="status" aria-live="polite"></p>
+        <div class="captured" aria-hidden="true">
+          <div class="captured-row" data-role="captured-b"></div>
+          <div class="captured-row" data-role="captured-w"></div>
+        </div>
+        <div class="controls">
+          <button type="button" class="btn btn-secondary" data-action="undo">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4 12l5 5M4.5 12H15a5 5 0 0 1 0 10h-2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="btn.undo">Zurück</span>
+          </button>
+          <button type="button" class="btn btn-primary" data-action="new">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            <span data-i18n="btn.newGame">Neues Spiel</span>
+          </button>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <div id="overlay" class="overlay" hidden></div>
+</body>
+</html>
