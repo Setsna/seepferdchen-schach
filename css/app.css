@@ -296,7 +296,7 @@ body[data-screen="two"] .topbar { display: none; }
 .sq.selected .piece { scale: 1.06; }
 /* Tischmodus: schwarze Figuren für das Kind gegenüber aufrecht, keine Koordinaten */
 .board.table .sq[data-color="b"] .piece { rotate: 180deg; }
-.board.table .coord { display: none; }
+/* Koordinaten im Tischmodus: siehe Abschnitt ganz unten */
 
 /* Legales Ziel: Punkt auf leerem Feld, Ring auf Schlagfeld */
 .sq.target::after {
@@ -392,3 +392,84 @@ body[data-screen="two"] .topbar { display: none; }
   cursor: pointer;
 }
 .promo-btn img { width: 100%; max-width: 96px; aspect-ratio: 1; }
+
+/* ---------- Gegen den Computer: Auswahl ---------- */
+.screen-setup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 8px 24px 24px;
+  overflow: hidden;
+}
+.setup-sub { margin: 10px 0 0; font-size: clamp(22px, 3.2vw, 30px); font-weight: 700; text-align: center; }
+.choice-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: min(100%, 880px);
+}
+.choice {
+  font: inherit;
+  color: var(--navy);
+  min-height: 96px;
+  padding: 14px 12px;
+  border-radius: 24px;
+  border: 3px solid rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.75);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  text-align: center;
+}
+.choice[aria-pressed="true"] {
+  background: var(--weiss);
+  border-color: var(--navy);
+  box-shadow: 0 8px 22px rgba(3, 20, 35, 0.18);
+}
+.choice-title { font-size: 24px; font-weight: 700; }
+.choice-sub { font-size: 17px; color: var(--navy-weich); }
+.choice-color img { width: 56px; height: 56px; }
+.choice-dice { display: flex; }
+.choice-dice img { width: 44px; height: 44px; margin: 6px -4px; }
+.choice:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+.btn-big { font-size: 24px; min-height: 64px; padding: 0 40px; margin-top: 12px; }
+@media (orientation: portrait) and (max-width: 600px) {
+  .choice-row { grid-template-columns: 1fr; }
+}
+
+/* ---------- Gegen den Computer: Spiel ---------- */
+.screen-game {
+  display: flex;
+  flex-direction: column;   /* hochkant: Brett oben, Bedienung unten */
+  gap: 10px;
+  padding: 4px 16px 16px;
+}
+.game-panel {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.game-panel .status { background: rgba(255, 255, 255, 0.7); color: var(--navy-weich); }
+.game-panel .status.is-you { background: var(--navy); color: var(--weiss); font-size: 24px; }
+.game-panel .status.is-check { background: var(--check); color: var(--weiss); }
+.game-info { margin: 0; font-size: 17px; color: var(--navy); }
+.captured { display: flex; flex-direction: column; gap: 2px; }
+@media (orientation: landscape) {
+  .screen-game { flex-direction: row; padding: 4px 16px 16px; }
+  .game-panel { width: clamp(220px, 26vw, 300px); justify-content: center; }
+  .game-panel .controls { flex-direction: column; width: 100%; }
+  .game-panel .btn { width: 100%; }
+}
+
+/* ---------- Koordinaten im Tischmodus: doppelt (unten/links für Weiß, oben/rechts gedreht für Schwarz) ---------- */
+.coord-file-top, .coord-rank-right { display: none; rotate: 180deg; }
+.board.table .coord { display: block; }
+.board.table .coord-file-top { left: 4px; top: 3px; right: auto; bottom: auto; }
+.board.table .coord-rank-right { right: 4px; bottom: 4px; left: auto; top: auto; }

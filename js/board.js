@@ -1,6 +1,6 @@
 // Brett zeichnen und Eingabe (Tippen-Tippen). Kennt keine Schachregeln,
 // fragt sie über die übergebenen Funktionen ab.
-import { squareLabel, t } from './i18n.js?v=3';
+import { squareLabel, t } from './i18n.js?v=4';
 
 const FILES = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
 const PIECE_SRC = (p) => `./img/pieces/${p.color}${p.type.toUpperCase()}.svg`;
@@ -61,7 +61,14 @@ export class Board {
       const coordRank = document.createElement('span');
       coordRank.className = 'coord coord-rank';
       coordRank.setAttribute('aria-hidden', 'true');
-      sq.append(coordFile, coordRank);
+      // Zusätzliche, gedrehte Koordinaten für die Gegenseite (nur im Tischmodus sichtbar)
+      const coordFileTop = document.createElement('span');
+      coordFileTop.className = 'coord coord-file-top';
+      coordFileTop.setAttribute('aria-hidden', 'true');
+      const coordRankRight = document.createElement('span');
+      coordRankRight.className = 'coord coord-rank-right';
+      coordRankRight.setAttribute('aria-hidden', 'true');
+      sq.append(coordFile, coordRank, coordFileTop, coordRankRight);
       this.el.appendChild(sq);
     }
     this.layout();
@@ -83,6 +90,8 @@ export class Board {
       // Koordinaten nur am unteren und linken Rand
       cell.querySelector('.coord-file').textContent = row === 7 ? FILES[fileIdx] : '';
       cell.querySelector('.coord-rank').textContent = col === 0 ? String(rank) : '';
+      cell.querySelector('.coord-file-top').textContent = row === 0 ? FILES[fileIdx] : '';
+      cell.querySelector('.coord-rank-right').textContent = col === 7 ? String(rank) : '';
       this.squares.set(square, cell);
     });
   }

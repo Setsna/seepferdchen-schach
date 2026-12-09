@@ -45,6 +45,14 @@ const TEXTS = {
     'end.draw.title': 'Unentschieden',
 
     'promo.choose': 'Wähle eine neue Figur',
+    'setup.levelTitle': 'Wie stark soll der Computer sein?',
+    'level.easy': 'Einsteiger', 'level.medium': 'Fortgeschritten', 'level.hard': 'Profi',
+    'level.easy.sub': 'Für den Anfang', 'level.medium.sub': 'Schon kniffliger', 'level.hard.sub': 'Für Schach-Profis',
+    'color.choose': 'Welche Farbe spielst du?',
+    'color.white': 'Weiß', 'color.black': 'Schwarz', 'color.random': 'Zufall',
+    'btn.play': "Los geht's!",
+    'ai.thinking': 'Der Computer denkt nach …',
+    'game.youPlay': '{level} · Du spielst {color}',
 
     'piece.k': 'König', 'piece.q': 'Dame', 'piece.r': 'Turm',
     'piece.b': 'Läufer', 'piece.n': 'Springer', 'piece.p': 'Bauer',
@@ -96,6 +104,14 @@ const TEXTS = {
     'end.draw.title': 'Draw',
 
     'promo.choose': 'Choose a new piece',
+    'setup.levelTitle': 'How strong should the computer be?',
+    'level.easy': 'Beginner', 'level.medium': 'Advanced', 'level.hard': 'Expert',
+    'level.easy.sub': 'For getting started', 'level.medium.sub': 'A bit trickier', 'level.hard.sub': 'For chess experts',
+    'color.choose': 'Which colour do you play?',
+    'color.white': 'White', 'color.black': 'Black', 'color.random': 'Random',
+    'btn.play': "Let's go!",
+    'ai.thinking': 'The computer is thinking …',
+    'game.youPlay': '{level} · You play {color}',
 
     'piece.k': 'king', 'piece.q': 'queen', 'piece.r': 'rook',
     'piece.b': 'bishop', 'piece.n': 'knight', 'piece.p': 'pawn',

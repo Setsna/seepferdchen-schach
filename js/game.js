@@ -1,14 +1,20 @@
 // Spiel-Logik: dünne Hülle um chess.js.
 // Kein DOM hier drin, damit die Datei auch in Node getestet werden kann.
-import { Chess } from '../vendor/chess.js?v=3';
+import { Chess } from '../vendor/chess.js?v=4';
 
 export class Game {
   constructor(fen) {
-    this.chess = fen ? new Chess(fen) : new Chess();
+    this.reset(fen);
   }
 
   reset(fen) {
     this.chess = fen ? new Chess(fen) : new Chess();
+    this.startFen = this.chess.fen();
+  }
+
+  /** Alle Züge seit der Startstellung als {from, to, promotion} (für die Engine) */
+  movesSinceStart() {
+    return this.chess.history({ verbose: true }).map((m) => (m.promotion ? { from: m.from, to: m.to, promotion: m.promotion } : { from: m.from, to: m.to }));
   }
 
   fen() { return this.chess.fen(); }
