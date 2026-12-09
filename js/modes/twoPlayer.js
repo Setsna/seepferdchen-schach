@@ -1,10 +1,10 @@
 // Modus „Zu zweit“ im Tischmodus: Das iPad liegt flach zwischen zwei Kindern.
 // Weiß sitzt unten, Schwarz oben. Schwarze Figuren und die obere Spielerleiste
 // sind um 180° gedreht, damit beide alles richtig herum sehen.
-import { Game } from '../game.js?v=5';
-import { Board, fitBoard } from '../board.js?v=5';
-import { t, onLangChange, toggleLang } from '../i18n.js?v=5';
-import { confirmDialog, choosePromotion, showEnd } from '../ui.js?v=5';
+import { Game } from '../game.js?v=9';
+import { Board, fitBoard } from '../board.js?v=9';
+import { t, onLangChange, toggleLang } from '../i18n.js?v=9';
+import { confirmDialog, choosePromotion, showEnd } from '../ui.js?v=9';
 
 const END_KEYS = {
   stalemate: 'end.stalemate',

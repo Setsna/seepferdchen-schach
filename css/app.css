@@ -553,3 +553,17 @@ body[data-screen="two"] .topbar { display: none; }
   border: 4px dashed var(--welle);
   pointer-events: none;
 }
+
+/* Rätsel-Übersicht: Kachelliste scrollt (nur sie), Rest bleibt stehen */
+.screen-puzzle-list { justify-content: flex-start; padding-top: 16px; }
+.puzzle-scroll {
+  flex: 1;
+  min-height: 0;
+  width: min(100%, 880px);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  padding: 4px 4px 24px;
+}
+.puzzle-scroll .puzzle-grid { width: 100%; margin-top: 0; }

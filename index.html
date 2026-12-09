@@ -9,21 +9,21 @@
   <title>Seepferdchen-Schach</title>
   <link rel="preload" href="fonts/andika-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/andika-bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/app.css?v=5">
+  <link rel="stylesheet" href="css/app.css?v=9">
   <!-- Vorlade-Liste: das Start-Modul und jedes Modul, das es direkt oder indirekt importiert.
        Adresse genau wie in der Import-Zeile, auch ?v=N. Kommt ein Import dazu oder fällt einer weg: hier mit ändern.
        Prüfen (im Projektordner): py ..\Ladezeiten\tools\vorladeliste.py pruefen repo -->
-  <link rel="modulepreload" href="js/main.js?v=5">
-  <link rel="modulepreload" href="js/i18n.js?v=5">
-  <link rel="modulepreload" href="js/ui.js?v=5">
-  <link rel="modulepreload" href="js/modes/twoPlayer.js?v=5">
-  <link rel="modulepreload" href="js/modes/vsComputer.js?v=5">
-  <link rel="modulepreload" href="js/modes/puzzles.js?v=5">
-  <link rel="modulepreload" href="js/engine/mate.js?v=5">
-  <link rel="modulepreload" href="js/game.js?v=5">
-  <link rel="modulepreload" href="js/board.js?v=5">
-  <link rel="modulepreload" href="vendor/chess.js?v=5">
-  <script type="module" src="js/main.js?v=5"></script>
+  <link rel="modulepreload" href="js/main.js?v=9">
+  <link rel="modulepreload" href="js/i18n.js?v=9">
+  <link rel="modulepreload" href="js/ui.js?v=9">
+  <link rel="modulepreload" href="js/modes/twoPlayer.js?v=9">
+  <link rel="modulepreload" href="js/modes/vsComputer.js?v=9">
+  <link rel="modulepreload" href="js/modes/puzzles.js?v=9">
+  <link rel="modulepreload" href="js/engine/mate.js?v=9">
+  <link rel="modulepreload" href="js/game.js?v=9">
+  <link rel="modulepreload" href="js/board.js?v=9">
+  <link rel="modulepreload" href="vendor/chess.js?v=9">
+  <script type="module" src="js/main.js?v=9"></script>
 </head>
 <body data-screen="start">
   <header class="topbar">
@@ -97,14 +97,14 @@
     </section>
 
     <!-- Rätsel: Übersicht -->
-    <section id="screen-puzzle-list" class="screen screen-setup" hidden>
+    <section id="screen-puzzle-list" class="screen screen-setup screen-puzzle-list" hidden>
       <h1 class="tagline" data-i18n="puzzle.choose">Wähle ein Rätsel</h1>
       <div class="choice-row" role="group">
         <button type="button" class="choice" data-puzzle-level="1" aria-pressed="true"><span class="choice-title" data-i18n="puzzle.level1"></span></button>
         <button type="button" class="choice" data-puzzle-level="2" aria-pressed="false"><span class="choice-title" data-i18n="puzzle.level2"></span></button>
         <button type="button" class="choice" data-puzzle-level="3" aria-pressed="false"><span class="choice-title" data-i18n="puzzle.level3"></span></button>
       </div>
-      <div class="puzzle-grid" data-role="puzzle-grid"></div>
+      <div class="puzzle-scroll scroll-y"><div class="puzzle-grid" data-role="puzzle-grid"></div></div>
     </section>
 
     <!-- Rätsel: ein Rätsel -->

@@ -1,9 +1,9 @@
 // Start der App: Sprache, Navigation zwischen den Bildschirmen, Gestensperre.
-import { initLang, applyStatic, toggleLang } from './i18n.js?v=5';
-import { confirmDialog, isOpen } from './ui.js?v=5';
-import { TwoPlayerMode } from './modes/twoPlayer.js?v=5';
-import { VsComputerMode } from './modes/vsComputer.js?v=5';
-import { PuzzleMode } from './modes/puzzles.js?v=5';
+import { initLang, applyStatic, toggleLang } from './i18n.js?v=9';
+import { confirmDialog, isOpen } from './ui.js?v=9';
+import { TwoPlayerMode } from './modes/twoPlayer.js?v=9';
+import { VsComputerMode } from './modes/vsComputer.js?v=9';
+import { PuzzleMode } from './modes/puzzles.js?v=9';
 
 initLang();
 applyStatic();
@@ -70,7 +70,10 @@ document.addEventListener('contextmenu', (e) => e.preventDefault());
 document.addEventListener('dblclick', (e) => e.preventDefault(), { passive: false });
 document.addEventListener('selectstart', (e) => e.preventDefault());
 document.addEventListener('dragstart', (e) => e.preventDefault());
-// Die Seite scrollt nie: Wischen (auch mit zwei Fingern) wird überall abgefangen
-document.addEventListener('touchmove', (e) => e.preventDefault(), { passive: false });
+// Die Seite scrollt nie: Wischen wird überall abgefangen – außer mit einem Finger in Listen (.scroll-y)
+document.addEventListener('touchmove', (e) => {
+  if (e.touches.length === 1 && e.target.closest('.scroll-y')) return;
+  e.preventDefault();
+}, { passive: false });
 
 show('start');

@@ -49,6 +49,12 @@ POSSIBILITY OF SUCH DAMAGE.
 - Quelle: SIL International (https://software.sil.org/andika/), Dateien übernommen aus dem Lernlagune-Projekt
 - Lizenz: **SIL Open Font License 1.1** – vollständiger Text in `fonts/OFL-Andika.txt`
 
+## Rätsel – `data/puzzles.json`
+
+- Rätsel mit `"source": "eigen"`: für dieses Projekt erstellt.
+- Rätsel mit `"source": "lichess:<PuzzleId>"`: aus der Lichess-Rätseldatenbank (https://database.lichess.org/, Stand 01.12.2026). Lizenz laut Quelle: **Creative Commons CC0** („Database exports are released under the Creative Commons CC0 license.“). Das jeweilige Rätsel ist unter https://lichess.org/training/<PuzzleId> zu finden.
+- Änderungen: Stellung nach dem ersten (Gegner-)Zug übernommen, Tipp-Texte automatisch aus dem ersten Lösungszug erzeugt.
+
 ## Eigener Code
 
 Alle übrigen Dateien (HTML, CSS, JS, Tests) sind für dieses Projekt geschrieben.

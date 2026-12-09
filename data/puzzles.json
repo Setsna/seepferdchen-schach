@@ -4,7 +4,9 @@
     "level": 1,
     "mateIn": 1,
     "fen": "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1",
-    "solution": ["a1a8"],
+    "solution": [
+      "a1a8"
+    ],
     "hintSquare": "a1",
     "hint": {
       "de": "Dein Turm kann bis ganz nach hinten fahren. Die Bauern sperren den König ein.",
@@ -17,7 +19,9 @@
     "level": 1,
     "mateIn": 1,
     "fen": "7k/4Q3/6K1/8/8/8/8/8 w - - 0 1",
-    "solution": ["e7h7"],
+    "solution": [
+      "e7h7"
+    ],
     "hintSquare": "e7",
     "hint": {
       "de": "Deine Dame darf ganz nah an den König. Dein König passt auf sie auf.",
@@ -30,7 +34,9 @@
     "level": 1,
     "mateIn": 1,
     "fen": "r5k1/8/8/8/8/8/5PPP/6K1 b - - 0 1",
-    "solution": ["a8a1"],
+    "solution": [
+      "a8a1"
+    ],
     "hintSquare": "a8",
     "hint": {
       "de": "Der weiße König steht hinter seinen Bauern fest. Wer kann die erste Reihe erreichen?",
@@ -43,7 +49,9 @@
     "level": 1,
     "mateIn": 1,
     "fen": "6rk/6pp/8/6N1/8/8/8/K7 w - - 0 1",
-    "solution": ["g5f7"],
+    "solution": [
+      "g5f7"
+    ],
     "hintSquare": "g5",
     "hint": {
       "de": "Der König ist von seinen eigenen Figuren umzingelt. Der Springer kann über alles springen.",
@@ -56,7 +64,9 @@
     "level": 1,
     "mateIn": 1,
     "fen": "k7/p7/8/8/8/7B/8/1R2K3 w - - 0 1",
-    "solution": ["h3g2"],
+    "solution": [
+      "h3g2"
+    ],
     "hintSquare": "h3",
     "hint": {
       "de": "Dein Turm bewacht schon die b-Linie. Jetzt fehlt nur noch ein Schach auf der langen Diagonale.",
@@ -65,11 +75,915 @@
     "source": "eigen"
   },
   {
+    "id": "li-BYRGO",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "R7/8/5Kpk/8/7r/8/8/8 w - - 29 91",
+    "solution": [
+      "a8h8"
+    ],
+    "hintSquare": "a8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:BYRGO"
+  },
+  {
+    "id": "li-PAUiG",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/8/8/P7/6p1/6k1/8/r4R1K b - - 4 52",
+    "solution": [
+      "a1f1"
+    ],
+    "hintSquare": "a1",
+    "hint": {
+      "de": "Nimm deinen Turm. Schlag eine Figur und gib Schach!",
+      "en": "Use your rook. Capture a piece and give check!"
+    },
+    "source": "lichess:PAUiG"
+  },
+  {
+    "id": "li-7VYyl",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/3r2p1/4R1K1/5P2/8/8/8/8 w - - 31 68",
+    "solution": [
+      "e6e8"
+    ],
+    "hintSquare": "e6",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:7VYyl"
+  },
+  {
+    "id": "li-9g95b",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/8/8/8/7P/1r3k2/R4p2/5K2 b - - 0 53",
+    "solution": [
+      "b3b1"
+    ],
+    "hintSquare": "b3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:9g95b"
+  },
+  {
+    "id": "li-a5Vdj",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/8/5P1R/8/5r1p/7k/8/7K b - - 1 74",
+    "solution": [
+      "f4f1"
+    ],
+    "hintSquare": "f4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:a5Vdj"
+  },
+  {
+    "id": "li-Rnstc",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/8/7R/6P1/4p3/4r1kP/8/6K1 b - - 2 48",
+    "solution": [
+      "e3e1"
+    ],
+    "hintSquare": "e3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:Rnstc"
+  },
+  {
+    "id": "li-utmqE",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/8/P7/1RR5/K1P5/2k5/3r4/8 b - - 4 71",
+    "solution": [
+      "d2a2"
+    ],
+    "hintSquare": "d2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:utmqE"
+  },
+  {
+    "id": "li-Q679o",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/5p1p/5P2/5rP1/8/3R4/4K3/8 w - - 9 76",
+    "solution": [
+      "d3d8"
+    ],
+    "hintSquare": "d3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:Q679o"
+  },
+  {
+    "id": "li-d6QVq",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "1Rr3k1/5p2/5P1K/7p/1P6/8/8/8 w - - 7 49",
+    "solution": [
+      "b8c8"
+    ],
+    "hintSquare": "b8",
+    "hint": {
+      "de": "Nimm deinen Turm. Schlag eine Figur und gib Schach!",
+      "en": "Use your rook. Capture a piece and give check!"
+    },
+    "source": "lichess:d6QVq"
+  },
+  {
+    "id": "li-qddj4",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "k7/r7/P2R4/4BP1r/4K3/8/8/8 w - - 1 55",
+    "solution": [
+      "d6d8"
+    ],
+    "hintSquare": "d6",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:qddj4"
+  },
+  {
+    "id": "li-RoggS",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/3R4/5k2/3p2pK/3r4/5P1P/8/8 b - - 3 46",
+    "solution": [
+      "d4h4"
+    ],
+    "hintSquare": "d4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:RoggS"
+  },
+  {
+    "id": "li-WKp2x",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "7R/8/8/4p3/3k3P/3r1p2/5P2/5K2 b - - 1 42",
+    "solution": [
+      "d3d1"
+    ],
+    "hintSquare": "d3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:WKp2x"
+  },
+  {
+    "id": "li-IAokh",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6Q1/r7/7P/1p2b3/2P5/1P1k4/8/3K4 b - - 0 43",
+    "solution": [
+      "a7a1"
+    ],
+    "hintSquare": "a7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:IAokh"
+  },
+  {
+    "id": "li-voKFZ",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "7k/7p/8/8/P2qn3/Q5P1/6KP/8 w - - 2 36",
+    "solution": [
+      "a3f8"
+    ],
+    "hintSquare": "a3",
+    "hint": {
+      "de": "Nimm deine Dame. Gib Schach!",
+      "en": "Use your queen. Give check!"
+    },
+    "source": "lichess:voKFZ"
+  },
+  {
+    "id": "li-SZr8L",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/6pp/4P3/4r3/1R1p4/6K1/7P/8 w - - 1 35",
+    "solution": [
+      "b4b8"
+    ],
+    "hintSquare": "b4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:SZr8L"
+  },
+  {
+    "id": "li-AxhJH",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "2Q2q1k/6pp/8/4p3/8/6P1/6KP/8 w - - 0 35",
+    "solution": [
+      "c8f8"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deine Dame. Schlag eine Figur und gib Schach!",
+      "en": "Use your queen. Capture a piece and give check!"
+    },
+    "source": "lichess:AxhJH"
+  },
+  {
+    "id": "li-0AcJu",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "2k5/2r5/R1P1p3/6Pb/8/8/P7/4K3 w - - 1 48",
+    "solution": [
+      "a6a8"
+    ],
+    "hintSquare": "a6",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:0AcJu"
+  },
+  {
+    "id": "li-5J9EL",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "5R2/4p3/8/4r1p1/5nk1/R7/7P/7K b - - 1 55",
+    "solution": [
+      "e5e1"
+    ],
+    "hintSquare": "e5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:5J9EL"
+  },
+  {
+    "id": "li-H8Qlx",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/6p1/6P1/4R2P/1pb4K/2r5/8/8 w - - 1 49",
+    "solution": [
+      "e5e8"
+    ],
+    "hintSquare": "e5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:H8Qlx"
+  },
+  {
+    "id": "li-uEjGG",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "5r1k/4N2p/8/8/8/4Q3/6PP/q4BK1 b - - 0 33",
+    "solution": [
+      "a1f1"
+    ],
+    "hintSquare": "a1",
+    "hint": {
+      "de": "Nimm deine Dame. Schlag eine Figur und gib Schach!",
+      "en": "Use your queen. Capture a piece and give check!"
+    },
+    "source": "lichess:uEjGG"
+  },
+  {
+    "id": "li-cfIPe",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/6p1/3p2P1/1rb5/p7/6PK/8/4R3 w - - 0 45",
+    "solution": [
+      "e1e8"
+    ],
+    "hintSquare": "e1",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:cfIPe"
+  },
+  {
+    "id": "li-azijd",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "1k6/1p6/1P3R2/3p4/4p3/1KP5/5p1r/8 w - - 1 48",
+    "solution": [
+      "f6f8"
+    ],
+    "hintSquare": "f6",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:azijd"
+  },
+  {
+    "id": "li-JYEw8",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/6p1/p1r3P1/3R4/7p/KP6/P7/8 w - - 0 44",
+    "solution": [
+      "d5d8"
+    ],
+    "hintSquare": "d5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:JYEw8"
+  },
+  {
+    "id": "li-7j2mB",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "2k5/2p5/8/2N3p1/4Rb2/P7/KP4r1/8 w - - 2 36",
+    "solution": [
+      "e4e8"
+    ],
+    "hintSquare": "e4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:7j2mB"
+  },
+  {
+    "id": "li-p6Rj5",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/7p/3r2pk/4p3/2N5/8/6PP/3R3K b - - 0 55",
+    "solution": [
+      "d6d1"
+    ],
+    "hintSquare": "d6",
+    "hint": {
+      "de": "Nimm deinen Turm. Schlag eine Figur und gib Schach!",
+      "en": "Use your rook. Capture a piece and give check!"
+    },
+    "source": "lichess:p6Rj5"
+  },
+  {
+    "id": "li-YwXhm",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "1r4k1/6pp/p7/8/8/8/R4PPP/6K1 b - - 2 32",
+    "solution": [
+      "b8b1"
+    ],
+    "hintSquare": "b8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:YwXhm"
+  },
+  {
+    "id": "li-GKYVV",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "5k2/5p2/p2R1Pn1/8/2r5/6Kp/P7/8 w - - 0 38",
+    "solution": [
+      "d6d8"
+    ],
+    "hintSquare": "d6",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:GKYVV"
+  },
+  {
+    "id": "li-BmCZE",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "5r1k/7p/6p1/4R3/2p5/8/6PP/5R1K b - - 0 35",
+    "solution": [
+      "f8f1"
+    ],
+    "hintSquare": "f8",
+    "hint": {
+      "de": "Nimm deinen Turm. Schlag eine Figur und gib Schach!",
+      "en": "Use your rook. Capture a piece and give check!"
+    },
+    "source": "lichess:BmCZE"
+  },
+  {
+    "id": "li-rVKOP",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6R1/4k3/7p/1r6/2B2p2/2n5/5PP1/5K2 b - - 5 46",
+    "solution": [
+      "b5b1"
+    ],
+    "hintSquare": "b5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:rVKOP"
+  },
+  {
+    "id": "li-dYrpr",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "4k3/4P3/4K2R/3p4/p1pP4/2P5/8/1q6 w - - 0 65",
+    "solution": [
+      "h6h8"
+    ],
+    "hintSquare": "h6",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:dYrpr"
+  },
+  {
+    "id": "li-S90dc",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "1k6/ppp5/8/4Pr2/7p/3R3P/1P6/7K w - - 0 38",
+    "solution": [
+      "d3d8"
+    ],
+    "hintSquare": "d3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:S90dc"
+  },
+  {
+    "id": "li-wpGRx",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/5ppp/8/5P2/rp2R3/8/P5KP/8 w - - 0 41",
+    "solution": [
+      "e4e8"
+    ],
+    "hintSquare": "e4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:wpGRx"
+  },
+  {
+    "id": "li-ml87C",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "4r1k1/5p2/6p1/7p/8/1P3P2/3R2PP/7K b - - 0 37",
+    "solution": [
+      "e8e1"
+    ],
+    "hintSquare": "e8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:ml87C"
+  },
+  {
+    "id": "li-KEimO",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/8/R2R4/4pk2/8/1PPn3P/P1r5/K7 b - - 0 47",
+    "solution": [
+      "c2c1"
+    ],
+    "hintSquare": "c2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:KEimO"
+  },
+  {
+    "id": "li-UXwIq",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "2k5/1p3rp1/3KR3/pP4p1/P7/8/6P1/8 w - - 2 48",
+    "solution": [
+      "e6e8"
+    ],
+    "hintSquare": "e6",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:UXwIq"
+  },
+  {
+    "id": "li-2iG7L",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/1p4k1/p4q2/3Q4/2p5/P5P1/1P5P/7K b - - 0 36",
+    "solution": [
+      "f6f1"
+    ],
+    "hintSquare": "f6",
+    "hint": {
+      "de": "Nimm deine Dame. Gib Schach!",
+      "en": "Use your queen. Give check!"
+    },
+    "source": "lichess:2iG7L"
+  },
+  {
+    "id": "li-Z0yCW",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/4r1pp/1k6/8/1b1N4/7P/2R2PP1/5K2 b - - 1 43",
+    "solution": [
+      "e7e1"
+    ],
+    "hintSquare": "e7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:Z0yCW"
+  },
+  {
+    "id": "li-4i2sP",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/5pp1/7p/4n3/8/1q6/6PP/1B1R2K1 w - - 0 36",
+    "solution": [
+      "d1d8"
+    ],
+    "hintSquare": "d1",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:4i2sP"
+  },
+  {
+    "id": "li-sYkfb",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "R7/6rk/6q1/7p/8/7P/1Q3PP1/3R3K b - - 10 46",
+    "solution": [
+      "g6g2"
+    ],
+    "hintSquare": "g6",
+    "hint": {
+      "de": "Nimm deine Dame. Schlag eine Figur und gib Schach!",
+      "en": "Use your queen. Capture a piece and give check!"
+    },
+    "source": "lichess:sYkfb"
+  },
+  {
+    "id": "li-lvwVl",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/p4R2/1p6/8/2P5/1Pk2p1r/P4P2/5K2 b - - 1 47",
+    "solution": [
+      "h3h1"
+    ],
+    "hintSquare": "h3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:lvwVl"
+  },
+  {
+    "id": "li-Mj7k3",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "5r1k/p2P4/7p/8/8/6B1/P5PP/5R1K b - - 0 43",
+    "solution": [
+      "f8f1"
+    ],
+    "hintSquare": "f8",
+    "hint": {
+      "de": "Nimm deinen Turm. Schlag eine Figur und gib Schach!",
+      "en": "Use your rook. Capture a piece and give check!"
+    },
+    "source": "lichess:Mj7k3"
+  },
+  {
+    "id": "li-Ktv5A",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/p4ppp/4p3/8/2r5/2P5/P3K3/3R4 w - - 0 36",
+    "solution": [
+      "d1d8"
+    ],
+    "hintSquare": "d1",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:Ktv5A"
+  },
+  {
+    "id": "li-pKdcl",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/p5p1/1p4K1/5p1P/P7/6p1/3R4/7r w - - 0 50",
+    "solution": [
+      "d2d8"
+    ],
+    "hintSquare": "d2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:pKdcl"
+  },
+  {
+    "id": "li-a1afw",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "2b4r/4r3/6k1/R7/2P5/P2R4/5PP1/6K1 b - - 0 33",
+    "solution": [
+      "e7e1"
+    ],
+    "hintSquare": "e7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:a1afw"
+  },
+  {
+    "id": "li-x94md",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/p5p1/8/6pQ/3q4/5PP1/7P/4r1RK b - - 2 33",
+    "solution": [
+      "d4g1"
+    ],
+    "hintSquare": "d4",
+    "hint": {
+      "de": "Nimm deine Dame. Schlag eine Figur und gib Schach!",
+      "en": "Use your queen. Capture a piece and give check!"
+    },
+    "source": "lichess:x94md"
+  },
+  {
+    "id": "li-M8VqX",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "5k2/5pp1/4p2p/8/Pq6/7P/5PP1/3Q2K1 w - - 5 33",
+    "solution": [
+      "d1d8"
+    ],
+    "hintSquare": "d1",
+    "hint": {
+      "de": "Nimm deine Dame. Gib Schach!",
+      "en": "Use your queen. Give check!"
+    },
+    "source": "lichess:M8VqX"
+  },
+  {
+    "id": "li-2BZU9",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/7p/R2pr1p1/3k1p2/1P6/P7/6PP/7K b - - 0 37",
+    "solution": [
+      "e6e1"
+    ],
+    "hintSquare": "e6",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:2BZU9"
+  },
+  {
+    "id": "li-RhVFr",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/5ppp/p7/4p3/r7/6PP/2R2PK1/8 w - - 0 37",
+    "solution": [
+      "c2c8"
+    ],
+    "hintSquare": "c2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:RhVFr"
+  },
+  {
+    "id": "li-zin6w",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "2r5/7N/R2bkp2/8/P7/7P/1P3PP1/6K1 b - - 4 42",
+    "solution": [
+      "c8c1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:zin6w"
+  },
+  {
+    "id": "li-nS0eC",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "7k/4R1pp/p7/3p4/4p3/7P/P5PK/r7 w - - 2 32",
+    "solution": [
+      "e7e8"
+    ],
+    "hintSquare": "e7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:nS0eC"
+  },
+  {
+    "id": "li-cBIiN",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/7p/P6R/3B4/1PpP2P1/2r3kP/8/6K1 b - - 0 49",
+    "solution": [
+      "c3c1"
+    ],
+    "hintSquare": "c3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:cBIiN"
+  },
+  {
+    "id": "li-ZgpDk",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "5k2/7p/1R6/2rb1Np1/3p4/6P1/5P1P/6K1 b - - 2 40",
+    "solution": [
+      "c5c1"
+    ],
+    "hintSquare": "c5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:ZgpDk"
+  },
+  {
+    "id": "li-udMl8",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "1R6/5p1k/P2p1P2/8/4r2p/6pP/6P1/6K1 b - - 0 36",
+    "solution": [
+      "e4e1"
+    ],
+    "hintSquare": "e4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:udMl8"
+  },
+  {
+    "id": "li-YaMpl",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "4r1k1/6p1/7p/1p6/3R4/8/PP3PPP/6K1 b - - 0 36",
+    "solution": [
+      "e8e1"
+    ],
+    "hintSquare": "e8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:YaMpl"
+  },
+  {
+    "id": "li-8wT6U",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "5b1k/pp4pp/8/8/4q3/8/P5PP/5R1K w - - 0 27",
+    "solution": [
+      "f1f8"
+    ],
+    "hintSquare": "f1",
+    "hint": {
+      "de": "Nimm deinen Turm. Schlag eine Figur und gib Schach!",
+      "en": "Use your rook. Capture a piece and give check!"
+    },
+    "source": "lichess:8wT6U"
+  },
+  {
+    "id": "li-i6BE1",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/5ppp/1r2p3/8/3P4/8/5PPP/2R3K1 w - - 0 28",
+    "solution": [
+      "c1c8"
+    ],
+    "hintSquare": "c1",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:i6BE1"
+  },
+  {
+    "id": "li-zl2Vj",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "k7/pp5p/2p5/8/6r1/4P3/PPP5/2KR4 w - - 0 33",
+    "solution": [
+      "d1d8"
+    ],
+    "hintSquare": "d1",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:zl2Vj"
+  },
+  {
+    "id": "li-LMSbs",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/1R6/p2p4/3P1k1p/P5nP/3r4/6R1/6K1 b - - 2 47",
+    "solution": [
+      "d3d1"
+    ],
+    "hintSquare": "d3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:LMSbs"
+  },
+  {
+    "id": "li-fGHij",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/5ppp/4p3/8/PR2P3/r6P/6PK/8 w - - 1 40",
+    "solution": [
+      "b4b8"
+    ],
+    "hintSquare": "b4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:fGHij"
+  },
+  {
+    "id": "li-uqbgf",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "8/4kp1p/1Q6/3r1b2/P4P2/4p3/6PP/6K1 b - - 5 36",
+    "solution": [
+      "d5d1"
+    ],
+    "hintSquare": "d5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:uqbgf"
+  },
+  {
     "id": "m2-001",
     "level": 2,
     "mateIn": 2,
     "fen": "7k/8/8/8/8/8/R7/1R4K1 w - - 0 1",
-    "solution": ["b1b7", "h8g8", "a2a8"],
+    "solution": [
+      "b1b7",
+      "h8g8",
+      "a2a8"
+    ],
     "hintSquare": "b1",
     "hint": {
       "de": "Treppe: Ein Turm sperrt eine Reihe ab, der andere gibt danach Matt.",
@@ -82,12 +996,1606 @@
     "level": 2,
     "mateIn": 2,
     "fen": "1r4k1/r7/8/8/8/8/8/7K b - - 0 1",
-    "solution": ["b8b2", "h1g1", "a7a1"],
+    "solution": [
+      "b8b2",
+      "h1g1",
+      "a7a1"
+    ],
     "hintSquare": "b8",
     "hint": {
       "de": "Treppe: Sperr zuerst die zweite Reihe ab. Dann kommt der andere Turm.",
       "en": "Ladder: first block the second row. Then the other rook comes."
     },
     "source": "eigen"
+  },
+  {
+    "id": "li-opE5J",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/6pp/8/8/1p3r2/3q3P/4R3/4K3 w - - 0 48",
+    "solution": [
+      "e2e8",
+      "f4f8",
+      "e8f8"
+    ],
+    "hintSquare": "e2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:opE5J"
+  },
+  {
+    "id": "li-ElpmS",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "8/7p/8/4Rpk1/1R6/2r5/6PP/7K b - - 0 43",
+    "solution": [
+      "c3c1",
+      "e5e1",
+      "c1e1"
+    ],
+    "hintSquare": "c3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:ElpmS"
+  },
+  {
+    "id": "li-Q4uZ0",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/2r3pp/8/8/1R3p2/7P/6PK/8 w - - 0 46",
+    "solution": [
+      "b4b8",
+      "c7c8",
+      "b8c8"
+    ],
+    "hintSquare": "b4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:Q4uZ0"
+  },
+  {
+    "id": "li-ZLXGL",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/5ppp/8/R7/P1r4P/8/8/6K1 w - - 0 40",
+    "solution": [
+      "a5a8",
+      "c4c8",
+      "a8c8"
+    ],
+    "hintSquare": "a5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:ZLXGL"
+  },
+  {
+    "id": "li-YqLD2",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/5ppp/8/3R4/4q3/8/2r4P/3R2K1 w - - 3 35",
+    "solution": [
+      "d5d8",
+      "e4e8",
+      "d8e8"
+    ],
+    "hintSquare": "d5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:YqLD2"
+  },
+  {
+    "id": "li-O9uAi",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "8/4Rppk/7p/8/r7/8/5PPP/6K1 b - - 3 34",
+    "solution": [
+      "a4a1",
+      "e7e1",
+      "a1e1"
+    ],
+    "hintSquare": "a4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:O9uAi"
+  },
+  {
+    "id": "li-JJF1m",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "r7/6pk/7p/8/8/1R6/5PPP/B5K1 b - - 0 38",
+    "solution": [
+      "a8a1",
+      "b3b1",
+      "a1b1"
+    ],
+    "hintSquare": "a8",
+    "hint": {
+      "de": "Nimm deinen Turm. Schlag eine Figur und gib Schach!",
+      "en": "Use your rook. Capture a piece and give check!"
+    },
+    "source": "lichess:JJF1m"
+  },
+  {
+    "id": "li-dt77G",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "1k6/ppp5/6r1/2P4R/1P6/8/4P2K/8 w - - 0 48",
+    "solution": [
+      "h5h8",
+      "g6g8",
+      "h8g8"
+    ],
+    "hintSquare": "h5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:dt77G"
+  },
+  {
+    "id": "li-PvlYA",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "3r2k1/4Rp1p/6p1/8/8/8/5PPP/6K1 b - - 0 27",
+    "solution": [
+      "d8d1",
+      "e7e1",
+      "d1e1"
+    ],
+    "hintSquare": "d8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:PvlYA"
+  },
+  {
+    "id": "li-lSC6M",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/8/4R2p/3p2p1/8/r4P2/6PP/7K b - - 0 36",
+    "solution": [
+      "a3a1",
+      "e6e1",
+      "a1e1"
+    ],
+    "hintSquare": "a3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:lSC6M"
+  },
+  {
+    "id": "li-qmX3m",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "8/6p1/8/p1r2k2/3R4/8/1P3PPP/6K1 b - - 0 37",
+    "solution": [
+      "c5c1",
+      "d4d1",
+      "c1d1"
+    ],
+    "hintSquare": "c5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:qmX3m"
+  },
+  {
+    "id": "li-Fntkl",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/6pp/8/8/1R6/p2r1P2/5KPP/8 w - - 0 36",
+    "solution": [
+      "b4b8",
+      "d3d8",
+      "b8d8"
+    ],
+    "hintSquare": "b4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:Fntkl"
+  },
+  {
+    "id": "li-ntGeO",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "4r3/2pR2nk/p5R1/7P/8/8/PP6/K7 b - - 4 36",
+    "solution": [
+      "e8e1",
+      "d7d1",
+      "e1d1"
+    ],
+    "hintSquare": "e8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:ntGeO"
+  },
+  {
+    "id": "li-FAQLK",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "k2r4/6pp/8/4R3/2P5/8/PP4PP/7K b - - 0 32",
+    "solution": [
+      "d8d1",
+      "e5e1",
+      "d1e1"
+    ],
+    "hintSquare": "d8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:FAQLK"
+  },
+  {
+    "id": "li-HOYd7",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "r7/1P4k1/2R1p2p/3p4/8/8/5PPP/6K1 b - - 0 37",
+    "solution": [
+      "a8a1",
+      "c6c1",
+      "a1c1"
+    ],
+    "hintSquare": "a8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:HOYd7"
+  },
+  {
+    "id": "li-PulzK",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "4r1k1/5p2/p4R1p/1p6/8/R7/6PP/7K b - - 0 28",
+    "solution": [
+      "e8e1",
+      "f6f1",
+      "e1f1"
+    ],
+    "hintSquare": "e8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:PulzK"
+  },
+  {
+    "id": "li-DIc9Z",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "1r4k1/5pp1/7p/8/8/8/2R2PPP/1R4K1 b - - 0 32",
+    "solution": [
+      "b8b1",
+      "c2c1",
+      "b1c1"
+    ],
+    "hintSquare": "b8",
+    "hint": {
+      "de": "Nimm deinen Turm. Schlag eine Figur und gib Schach!",
+      "en": "Use your rook. Capture a piece and give check!"
+    },
+    "source": "lichess:DIc9Z"
+  },
+  {
+    "id": "li-RCOhj",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/1p1R1p2/5p1P/p7/7n/4r3/7K/1B6 w - - 0 40",
+    "solution": [
+      "d7d8",
+      "e3e8",
+      "d8e8"
+    ],
+    "hintSquare": "d7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:RCOhj"
+  },
+  {
+    "id": "li-Swfbo",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/6pp/R4p2/1ppr4/8/4K1P1/7P/8 w - - 0 31",
+    "solution": [
+      "a6a8",
+      "d5d8",
+      "a8d8"
+    ],
+    "hintSquare": "a6",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:Swfbo"
+  },
+  {
+    "id": "li-2ARKe",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "4R3/2r2pkp/3P2p1/8/8/8/5PPP/6K1 b - - 0 34",
+    "solution": [
+      "c7c1",
+      "e8e1",
+      "c1e1"
+    ],
+    "hintSquare": "c7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:2ARKe"
+  },
+  {
+    "id": "li-DtgxC",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/5ppp/p3p3/3r4/2RP3P/6K1/8/8 w - - 3 37",
+    "solution": [
+      "c4c8",
+      "d5d8",
+      "c8d8"
+    ],
+    "hintSquare": "c4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:DtgxC"
+  },
+  {
+    "id": "li-Tcoju",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/3R2pp/4p3/8/5r2/p6P/P5PK/8 w - - 0 35",
+    "solution": [
+      "d7d8",
+      "f4f8",
+      "d8f8"
+    ],
+    "hintSquare": "d7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:Tcoju"
+  },
+  {
+    "id": "li-uHbEG",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/5ppp/3r4/R7/8/5N2/5PPP/6K1 b - - 0 24",
+    "solution": [
+      "d6d1",
+      "f3e1",
+      "d1e1"
+    ],
+    "hintSquare": "d6",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:uHbEG"
+  },
+  {
+    "id": "li-2kIpo",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "3R2Q1/2r1k3/p7/1p6/8/8/P4PPP/6K1 b - - 0 38",
+    "solution": [
+      "c7c1",
+      "d8d1",
+      "c1d1"
+    ],
+    "hintSquare": "c7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:2kIpo"
+  },
+  {
+    "id": "li-mHylE",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/R5pp/1p6/8/p7/5PP1/6KP/2r5 w - - 0 48",
+    "solution": [
+      "a7a8",
+      "c1c8",
+      "a8c8"
+    ],
+    "hintSquare": "a7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:mHylE"
+  },
+  {
+    "id": "li-iOdfX",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/7p/4R1p1/3p4/8/1Pr5/5PPP/6K1 b - - 0 32",
+    "solution": [
+      "c3c1",
+      "e6e1",
+      "c1e1"
+    ],
+    "hintSquare": "c3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:iOdfX"
+  },
+  {
+    "id": "li-SUB6v",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "k1r5/pp5p/8/8/8/P7/3R1PPP/6K1 b - - 0 36",
+    "solution": [
+      "c8c1",
+      "d2d1",
+      "c1d1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:SUB6v"
+  },
+  {
+    "id": "li-HwZ4T",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "2r5/kp6/4R3/pR6/3P4/8/5PPP/6K1 b - - 0 42",
+    "solution": [
+      "c8c1",
+      "e6e1",
+      "c1e1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:HwZ4T"
+  },
+  {
+    "id": "li-fFrYs",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "2k5/2p2p2/p7/8/P4R2/3r4/1B4PP/7K b - - 0 41",
+    "solution": [
+      "d3d1",
+      "f4f1",
+      "d1f1"
+    ],
+    "hintSquare": "d3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:fFrYs"
+  },
+  {
+    "id": "li-TJErB",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "1r4k1/6p1/4P1pp/3P4/8/P2R4/6PP/7K b - - 0 37",
+    "solution": [
+      "b8b1",
+      "d3d1",
+      "b1d1"
+    ],
+    "hintSquare": "b8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:TJErB"
+  },
+  {
+    "id": "li-T6tHJ",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "8/5pk1/4p1pp/4P3/8/3R4/2r2PPP/6K1 b - - 0 33",
+    "solution": [
+      "c2c1",
+      "d3d1",
+      "c1d1"
+    ],
+    "hintSquare": "c2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:T6tHJ"
+  },
+  {
+    "id": "li-RvE9h",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "2r4k/8/pp5p/4P3/8/1P6/P2R2PP/7K b - - 0 30",
+    "solution": [
+      "c8c1",
+      "d2d1",
+      "c1d1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:RvE9h"
+  },
+  {
+    "id": "li-uNVAe",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "8/2P2pk1/Q3p2p/3r1p2/8/P7/6PP/7K b - - 0 39",
+    "solution": [
+      "d5d1",
+      "a6f1",
+      "d1f1"
+    ],
+    "hintSquare": "d5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:uNVAe"
+  },
+  {
+    "id": "li-X63H3",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "8/5kp1/1PR2pp1/3p4/8/r7/5PPP/6K1 b - - 0 31",
+    "solution": [
+      "a3a1",
+      "c6c1",
+      "a1c1"
+    ],
+    "hintSquare": "a3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:X63H3"
+  },
+  {
+    "id": "li-D0Ruo",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "1r4k1/5p1p/4p1p1/8/3N4/4R3/5PPP/6K1 b - - 0 31",
+    "solution": [
+      "b8b1",
+      "e3e1",
+      "b1e1"
+    ],
+    "hintSquare": "b8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:D0Ruo"
+  },
+  {
+    "id": "li-ruXTF",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "k7/pp6/2q5/8/1P6/2P1rN2/1K1R2PP/8 w - - 3 36",
+    "solution": [
+      "d2d8",
+      "c6c8",
+      "d8c8"
+    ],
+    "hintSquare": "d2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:ruXTF"
+  },
+  {
+    "id": "li-tCc73",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/8/6p1/P2R3p/8/4P1B1/2r2PPP/6K1 b - - 0 36",
+    "solution": [
+      "c2c1",
+      "d5d1",
+      "c1d1"
+    ],
+    "hintSquare": "c2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:tCc73"
+  },
+  {
+    "id": "li-IYy7j",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/6pp/8/3R4/8/P5qP/1P3rP1/6RK w - - 0 30",
+    "solution": [
+      "d5d8",
+      "f2f8",
+      "d8f8"
+    ],
+    "hintSquare": "d5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:IYy7j"
+  },
+  {
+    "id": "li-cq29R",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/5ppp/2r5/Rp6/8/8/1P3PPP/6K1 w - - 0 27",
+    "solution": [
+      "a5a8",
+      "c6c8",
+      "a8c8"
+    ],
+    "hintSquare": "a5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:cq29R"
+  },
+  {
+    "id": "li-uBfWK",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/5ppp/4p3/1r4P1/2n1PK1P/8/R7/8 w - - 1 41",
+    "solution": [
+      "a2a8",
+      "b5b8",
+      "a8b8"
+    ],
+    "hintSquare": "a2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:uBfWK"
+  },
+  {
+    "id": "li-ZUruF",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "3r3k/p5p1/7p/8/2P1Q3/1P6/P5PP/7K b - - 0 33",
+    "solution": [
+      "d8d1",
+      "e4e1",
+      "d1e1"
+    ],
+    "hintSquare": "d8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:ZUruF"
+  },
+  {
+    "id": "li-3uWdA",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/5ppp/2q5/8/8/2p1P3/5PPP/3R2K1 w - - 0 38",
+    "solution": [
+      "d1d8",
+      "c6e8",
+      "d8e8"
+    ],
+    "hintSquare": "d1",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:3uWdA"
+  },
+  {
+    "id": "li-6k4Sa",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/5ppp/8/R7/1p6/1P2r3/1P4PP/3K4 w - - 0 31",
+    "solution": [
+      "a5a8",
+      "e3e8",
+      "a8e8"
+    ],
+    "hintSquare": "a5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:6k4Sa"
+  },
+  {
+    "id": "li-VBRxA",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "2r3k1/3Q1pb1/6pp/8/R7/8/6PP/2B4K b - - 0 30",
+    "solution": [
+      "c8c1",
+      "d7d1",
+      "c1d1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Schlag eine Figur und gib Schach!",
+      "en": "Use your rook. Capture a piece and give check!"
+    },
+    "source": "lichess:VBRxA"
+  },
+  {
+    "id": "li-mKMjR",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "r6k/1p3Q1B/2p5/3p4/1P6/8/5PPP/6K1 b - - 0 35",
+    "solution": [
+      "a8a1",
+      "h7b1",
+      "a1b1"
+    ],
+    "hintSquare": "a8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:mKMjR"
+  },
+  {
+    "id": "li-OMzJj",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/p1p2ppp/8/3R4/3pr3/8/PP6/7K w - - 2 35",
+    "solution": [
+      "d5d8",
+      "e4e8",
+      "d8e8"
+    ],
+    "hintSquare": "d5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:OMzJj"
+  },
+  {
+    "id": "li-Zyt37",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "2r3k1/p4p1p/6p1/8/8/1P6/P2R2PP/7K b - - 0 33",
+    "solution": [
+      "c8c1",
+      "d2d1",
+      "c1d1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:Zyt37"
+  },
+  {
+    "id": "li-4aZju",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "1r4k1/2R2p1p/4p1p1/R7/5P2/8/6PP/7K b - - 0 46",
+    "solution": [
+      "b8b1",
+      "c7c1",
+      "b1c1"
+    ],
+    "hintSquare": "b8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:4aZju"
+  },
+  {
+    "id": "li-sbdWw",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/p4ppp/8/3r4/8/3p4/P5PP/2R4K w - - 0 29",
+    "solution": [
+      "c1c8",
+      "d5d8",
+      "c8d8"
+    ],
+    "hintSquare": "c1",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:sbdWw"
+  },
+  {
+    "id": "li-TBCaF",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/p4ppp/8/8/3R4/7P/P3rPP1/6K1 w - - 1 29",
+    "solution": [
+      "d4d8",
+      "e2e8",
+      "d8e8"
+    ],
+    "hintSquare": "d4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:TBCaF"
+  },
+  {
+    "id": "li-jS7Yq",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/3R2pp/3p4/1npBpr2/8/8/6PK/8 w - - 0 48",
+    "solution": [
+      "d7d8",
+      "f5f8",
+      "d8f8"
+    ],
+    "hintSquare": "d7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:jS7Yq"
+  },
+  {
+    "id": "li-HEitO",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "8/6kp/1P2R1p1/p2r1p2/8/8/P5PP/7K b - - 0 34",
+    "solution": [
+      "d5d1",
+      "e6e1",
+      "d1e1"
+    ],
+    "hintSquare": "d5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:HEitO"
+  },
+  {
+    "id": "li-eAxKT",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "4k3/5Rpp/8/1p2N3/8/8/PPP3rP/1K6 b - - 0 24",
+    "solution": [
+      "g2g1",
+      "f7f1",
+      "g1f1"
+    ],
+    "hintSquare": "g2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:eAxKT"
+  },
+  {
+    "id": "li-HG3Vy",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/6pp/R2P4/8/1P3K2/2P3Pb/1P5q/8 w - - 0 38",
+    "solution": [
+      "a6a8",
+      "h3c8",
+      "a8c8"
+    ],
+    "hintSquare": "a6",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:HG3Vy"
+  },
+  {
+    "id": "li-7e23C",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "6k1/5pp1/7p/4P3/1pR5/8/1r3PPP/6K1 b - - 0 31",
+    "solution": [
+      "b2b1",
+      "c4c1",
+      "b1c1"
+    ],
+    "hintSquare": "b2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:7e23C"
+  },
+  {
+    "id": "li-6ZSl9",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "2r5/8/p4P2/3pR3/1p4k1/8/PP4PP/7K b - - 0 45",
+    "solution": [
+      "c8c1",
+      "e5e1",
+      "c1e1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:6ZSl9"
+  },
+  {
+    "id": "li-CSbjv",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "2r5/5pkp/6p1/R7/4P3/1B3P2/6PP/7K b - - 0 36",
+    "solution": [
+      "c8c1",
+      "b3d1",
+      "c1d1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:CSbjv"
+  },
+  {
+    "id": "li-ODfx3",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/p1R3pp/1p3p2/8/r7/5KP1/3r3P/8 w - - 5 51",
+    "solution": [
+      "c7c8",
+      "d2d8",
+      "c8d8"
+    ],
+    "hintSquare": "c7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:ODfx3"
+  },
+  {
+    "id": "li-qBprc",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "k2r4/1b4Qp/p7/3r4/8/6P1/5P1P/1R4K1 b - - 0 32",
+    "solution": [
+      "d5d1",
+      "b1d1",
+      "d8d1"
+    ],
+    "hintSquare": "d5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:qBprc"
+  },
+  {
+    "id": "li-wBJSH",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/4r1pp/pp3p2/7P/8/6P1/5P2/3R2K1 w - - 0 33",
+    "solution": [
+      "d1d8",
+      "e7e8",
+      "d8e8"
+    ],
+    "hintSquare": "d1",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:wBJSH"
+  },
+  {
+    "id": "li-tkXxl",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "8/3R2pk/8/8/1r6/6pP/2R3P1/6K1 b - - 0 46",
+    "solution": [
+      "b4b1",
+      "c2c1",
+      "b1c1",
+      "d7d1",
+      "c1d1"
+    ],
+    "hintSquare": "b4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:tkXxl"
+  },
+  {
+    "id": "li-aShDk",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "1r6/8/2k5/8/4R3/4B3/5PPP/1B4K1 b - - 0 47",
+    "solution": [
+      "b8b1",
+      "e3c1",
+      "b1c1",
+      "e4e1",
+      "c1e1"
+    ],
+    "hintSquare": "b8",
+    "hint": {
+      "de": "Nimm deinen Turm. Schlag eine Figur und gib Schach!",
+      "en": "Use your rook. Capture a piece and give check!"
+    },
+    "source": "lichess:aShDk"
+  },
+  {
+    "id": "li-G6rep",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "6k1/8/8/6B1/1P2r1P1/p2R4/P7/K7 b - - 0 46",
+    "solution": [
+      "e4e1",
+      "d3d1",
+      "e1d1",
+      "g5c1",
+      "d1c1"
+    ],
+    "hintSquare": "e4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:G6rep"
+  },
+  {
+    "id": "li-OB3pH",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "6k1/6pp/4K3/3p4/R6P/P7/1r6/2q5 w - - 0 37",
+    "solution": [
+      "a4a8",
+      "b2b8",
+      "a8b8",
+      "c1c8",
+      "b8c8"
+    ],
+    "hintSquare": "a4",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:OB3pH"
+  },
+  {
+    "id": "li-cvuoo",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "6k1/5ppp/1b6/4r3/8/5K2/2R3PP/8 w - - 0 33",
+    "solution": [
+      "c2c8",
+      "b6d8",
+      "c8d8",
+      "e5e8",
+      "d8e8"
+    ],
+    "hintSquare": "c2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:cvuoo"
+  },
+  {
+    "id": "li-KmyTV",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "8/8/7p/6p1/1PR5/r5Pk/1R5P/7K b - - 1 46",
+    "solution": [
+      "a3a1",
+      "b2b1",
+      "a1b1",
+      "c4c1",
+      "b1c1"
+    ],
+    "hintSquare": "a3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:KmyTV"
+  },
+  {
+    "id": "li-P6rtL",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "7k/4r1pp/1p6/1Pp2r2/8/8/2K5/3R4 w - - 0 31",
+    "solution": [
+      "d1d8",
+      "e7e8",
+      "d8e8",
+      "f5f8",
+      "e8f8"
+    ],
+    "hintSquare": "d1",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:P6rtL"
+  },
+  {
+    "id": "li-CqAk3",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "6k1/R4ppp/b2r4/8/8/8/2P3PK/8 w - - 4 40",
+    "solution": [
+      "a7a8",
+      "a6c8",
+      "a8c8",
+      "d6d8",
+      "c8d8"
+    ],
+    "hintSquare": "a7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:CqAk3"
+  },
+  {
+    "id": "li-F0LoI",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "4Q3/p5k1/1p1Q4/r7/7p/6pP/6P1/6K1 b - - 1 54",
+    "solution": [
+      "a5a1",
+      "d6d1",
+      "a1d1",
+      "e8e1",
+      "d1e1"
+    ],
+    "hintSquare": "a5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:F0LoI"
+  },
+  {
+    "id": "li-YSKDa",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "2r3k1/4Qp2/6p1/8/8/p2R4/5PPP/6K1 b - - 0 31",
+    "solution": [
+      "c8c1",
+      "d3d1",
+      "c1d1",
+      "e7e1",
+      "d1e1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:YSKDa"
+  },
+  {
+    "id": "li-Wt2Ye",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "8/k4p1p/6p1/B2R4/8/8/r4PPP/6K1 b - - 2 33",
+    "solution": [
+      "a2a1",
+      "d5d1",
+      "a1d1",
+      "a5e1",
+      "d1e1"
+    ],
+    "hintSquare": "a2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:Wt2Ye"
+  },
+  {
+    "id": "li-E41ig",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "Rb4k1/3b2p1/6P1/1p3p1P/3r4/8/8/K7 w - - 5 47",
+    "solution": [
+      "a8b8",
+      "d7c8",
+      "b8c8",
+      "d4d8",
+      "c8d8"
+    ],
+    "hintSquare": "a8",
+    "hint": {
+      "de": "Nimm deinen Turm. Schlag eine Figur und gib Schach!",
+      "en": "Use your rook. Capture a piece and give check!"
+    },
+    "source": "lichess:E41ig"
+  },
+  {
+    "id": "li-Ynmgd",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "6k1/R4ppp/8/4r3/8/7P/5PPK/1r6 w - - 0 34",
+    "solution": [
+      "a7a8",
+      "b1b8",
+      "a8b8",
+      "e5e8",
+      "b8e8"
+    ],
+    "hintSquare": "a7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:Ynmgd"
+  },
+  {
+    "id": "li-d4oaN",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "8/2k5/p1p4r/1p6/4PRB1/8/PPP5/1K6 b - - 0 38",
+    "solution": [
+      "h6h1",
+      "f4f1",
+      "h1f1",
+      "g4d1",
+      "f1d1"
+    ],
+    "hintSquare": "h6",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:d4oaN"
+  },
+  {
+    "id": "li-DqQgs",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "6k1/p4p2/4RQp1/3r4/8/8/PP4PP/7K b - - 0 33",
+    "solution": [
+      "d5d1",
+      "e6e1",
+      "d1e1",
+      "f6f1",
+      "e1f1"
+    ],
+    "hintSquare": "d5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:DqQgs"
+  },
+  {
+    "id": "li-IpEMS",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "6k1/R4ppp/8/4p3/8/5PKP/1r1r2P1/8 w - - 1 27",
+    "solution": [
+      "a7a8",
+      "b2b8",
+      "a8b8",
+      "d2d8",
+      "b8d8"
+    ],
+    "hintSquare": "a7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:IpEMS"
+  },
+  {
+    "id": "li-qiz2R",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "7k/p3r1pp/1p6/2pRPr2/8/8/7P/7K w - - 0 42",
+    "solution": [
+      "d5d8",
+      "e7e8",
+      "d8e8",
+      "f5f8",
+      "e8f8"
+    ],
+    "hintSquare": "d5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:qiz2R"
+  },
+  {
+    "id": "li-kO2gp",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "6k1/1R3ppp/p7/5b2/2K1n2P/8/3r2P1/8 w - - 3 35",
+    "solution": [
+      "b7b8",
+      "f5c8",
+      "b8c8",
+      "d2d8",
+      "c8d8"
+    ],
+    "hintSquare": "b7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:kO2gp"
+  },
+  {
+    "id": "li-yz8mv",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "4R3/p1r3p1/7p/8/6k1/1P6/P2R2PP/7K b - - 0 41",
+    "solution": [
+      "c7c1",
+      "d2d1",
+      "c1d1",
+      "e8e1",
+      "d1e1"
+    ],
+    "hintSquare": "c7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:yz8mv"
+  },
+  {
+    "id": "li-ScNIt",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "1k6/p1p3p1/1pB4p/5R2/6n1/3r4/1K6/4q3 w - - 0 43",
+    "solution": [
+      "f5f8",
+      "e1e8",
+      "f8e8",
+      "d3d8",
+      "e8d8"
+    ],
+    "hintSquare": "f5",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:ScNIt"
+  },
+  {
+    "id": "li-mQrd1",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "2r5/p3R3/8/6k1/5n2/1B3P2/PP3P1P/7K b - - 4 31",
+    "solution": [
+      "c8c1",
+      "b3d1",
+      "c1d1",
+      "e7e1",
+      "d1e1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:mQrd1"
+  },
+  {
+    "id": "li-M4ANy",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "6k1/4Rpp1/p6p/8/5Q2/8/1r3PPP/6K1 b - - 0 29",
+    "solution": [
+      "b2b1",
+      "f4c1",
+      "b1c1",
+      "e7e1",
+      "c1e1"
+    ],
+    "hintSquare": "b2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:M4ANy"
+  },
+  {
+    "id": "li-FmGro",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "2Q5/5ppk/4p2p/8/3R4/8/1r3PPP/6K1 b - - 0 43",
+    "solution": [
+      "b2b1",
+      "c8c1",
+      "b1c1",
+      "d4d1",
+      "c1d1"
+    ],
+    "hintSquare": "b2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:FmGro"
+  },
+  {
+    "id": "li-SLpl4",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "8/4R1bk/6pp/8/1P1R4/1r6/5PPP/6K1 b - - 0 38",
+    "solution": [
+      "b3b1",
+      "d4d1",
+      "b1d1",
+      "e7e1",
+      "d1e1"
+    ],
+    "hintSquare": "b3",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:SLpl4"
+  },
+  {
+    "id": "li-mMwA6",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "2r5/5Qpk/4p2p/p7/P7/3R4/6PP/7K b - - 0 37",
+    "solution": [
+      "c8c1",
+      "d3d1",
+      "c1d1",
+      "f7f1",
+      "d1f1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:mMwA6"
+  },
+  {
+    "id": "li-odN7G",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "2r5/5k2/1R6/5p1p/3R2n1/5N2/1P4PP/6K1 b - - 0 32",
+    "solution": [
+      "c8c1",
+      "d4d1",
+      "c1d1",
+      "f3e1",
+      "d1e1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:odN7G"
+  },
+  {
+    "id": "li-HYs0f",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "2r5/1k4p1/5p1p/B7/3Q4/8/P4PPP/6K1 b - - 0 48",
+    "solution": [
+      "c8c1",
+      "d4d1",
+      "c1d1",
+      "a5e1",
+      "d1e1"
+    ],
+    "hintSquare": "c8",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:HYs0f"
+  },
+  {
+    "id": "li-Nnqfu",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "8/2PR1ppk/7p/5R2/8/6bP/2r3P1/7K b - - 0 38",
+    "solution": [
+      "c2c1",
+      "d7d1",
+      "c1d1",
+      "f5f1",
+      "d1f1"
+    ],
+    "hintSquare": "c2",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:Nnqfu"
+  },
+  {
+    "id": "li-saWp3",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "5k2/p4p2/5P1p/8/5P2/7P/P1rr4/1R3K2 w - - 3 36",
+    "solution": [
+      "b1b8",
+      "c2c8",
+      "b8c8",
+      "d2d8",
+      "c8d8"
+    ],
+    "hintSquare": "b1",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:saWp3"
+  },
+  {
+    "id": "li-4c3Ee",
+    "level": 3,
+    "mateIn": 3,
+    "fen": "7k/R3p2p/p2bN1p1/8/P1r5/7P/8/7K w - - 3 41",
+    "solution": [
+      "a7a8",
+      "d6b8",
+      "a8b8",
+      "c4c8",
+      "b8c8"
+    ],
+    "hintSquare": "a7",
+    "hint": {
+      "de": "Nimm deinen Turm. Gib Schach!",
+      "en": "Use your rook. Give check!"
+    },
+    "source": "lichess:4c3Ee"
   }
 ]

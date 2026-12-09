@@ -2,11 +2,11 @@
 // Jedes erzwungene Matt zählt (nicht nur die hinterlegte Lösung). Gegnerzüge = zäheste Verteidigung.
 // Rückmeldung (Entscheidung 09.12.2026): Matt in 1 sofort; ab Matt in 2 wird bis zum Zuglimit weitergespielt.
 // Gelöste Rätsel werden nur im Arbeitsspeicher markiert (Neuladen = alles wieder offen).
-import { Game } from '../game.js?v=5';
-import { Board, fitBoard } from '../board.js?v=5';
-import { t, getLang, onLangChange } from '../i18n.js?v=5';
-import { choosePromotion, showDialog } from '../ui.js?v=5';
-import { bestDefense, findForcedMate } from '../engine/mate.js?v=5';
+import { Game } from '../game.js?v=9';
+import { Board, fitBoard } from '../board.js?v=9';
+import { t, getLang, onLangChange } from '../i18n.js?v=9';
+import { choosePromotion, showDialog } from '../ui.js?v=9';
+import { bestDefense, findForcedMate } from '../engine/mate.js?v=9';
 
 const REPLY_MS = 700;     // Gegnerzug nicht blitzartig
 const SOLUTION_MS = 1000; // Tempo beim Vorspielen der Lösung
@@ -28,7 +28,12 @@ export class PuzzleMode {
 
     this.list.addEventListener('click', (e) => {
       const lv = e.target.closest('[data-puzzle-level]');
-      if (lv) { this.level = Number(lv.dataset.puzzleLevel); this.renderList(); return; }
+      if (lv) {
+        this.level = Number(lv.dataset.puzzleLevel);
+        this.renderList();
+        this.list.querySelector('.puzzle-scroll').scrollTop = 0;
+        return;
+      }
       const tile = e.target.closest('[data-puzzle-id]');
       if (tile) this.open(tile.dataset.puzzleId);
     });
@@ -68,7 +73,7 @@ export class PuzzleMode {
   async load() {
     if (this.puzzles) return;
     try {
-      const res = await fetch('./data/puzzles.json?v=5');
+      const res = await fetch('./data/puzzles.json?v=9');
       this.puzzles = await res.json();
     } catch (err) {
       console.error('[rätsel] Laden fehlgeschlagen', err);
@@ -279,7 +284,9 @@ export class PuzzleMode {
     });
     this.el.counter.textContent = this.solutionShown
       ? t('puzzle.solutionShown')
-      : t(this.movesLeft === 1 ? 'puzzle.movesLeft.1' : 'puzzle.movesLeft.n', { n: this.movesLeft });
+      : st.result === 'mate'
+        ? t('status.mate')
+        : t(this.movesLeft === 1 ? 'puzzle.movesLeft.1' : 'puzzle.movesLeft.n', { n: this.movesLeft });
     this.el.counter.classList.toggle('is-last', !this.solutionShown && this.movesLeft === 1);
     this.el.hint.hidden = this.hintStage < 2;
     this.el.hint.textContent = this.hintStage >= 2 ? `${t('puzzle.hintLabel')} ${p.hint[getLang()]}` : '';
