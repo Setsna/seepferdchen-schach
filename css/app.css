@@ -22,10 +22,12 @@
   --welle: #2d6f98;
   --weiss: #ffffff;
   --sand: #f3efe3;          /* helle Felder */
-  --wasser: #5f93ab;        /* dunkle Felder */
-  --last: rgba(255, 213, 102, 0.55);
+  --wasser: #457a94;        /* dunkle Felder: Hell/Dunkel 4,1:1, weiße Koordinaten 4,7:1 */
+  --last-hell: #f5dd8f;     /* letzter Zug auf hellem Feld */
+  --last-dunkel: #cfa94f;   /* letzter Zug auf dunklem Feld (deckend statt Überlagerung: kein Olivgrün) */
+  --hinweis: #e8734a;       /* Tipp-Markierung: hebt sich von Hell, Dunkel und Auswahl ab */
   --check: #d6453d;
-  --ziel: rgba(11, 49, 85, 0.42);
+  --ziel: rgba(11, 49, 85, 0.5);
   --panel: rgba(255, 255, 255, 0.9);
   --radius: 18px;
   --gap: 12px;
@@ -245,7 +247,11 @@ body[data-screen="two"] .topbar { display: none; }
 .captured-row { display: flex; flex-wrap: wrap; justify-content: center; min-height: 28px; }
 .captured-row img { width: 28px; height: 28px; opacity: 0.85; }
 
+/* Zweizeilige Statuszeile (schmale Leisten) soll nicht wie eine gequetschte Pille aussehen */
+.player-panel .status { border-radius: 20px; text-wrap: balance; }
 @media (orientation: landscape) {
+  .player-panel .status { font-size: 18px; padding: 8px 12px; }
+  .player-panel.is-turn .status { font-size: 21px; }
   .screen-table { flex-direction: row; padding: 12px; }
   .player-panel { width: clamp(170px, 17vw, 230px); }
   .player-panel .controls { flex-direction: column; width: 100%; }
@@ -280,19 +286,16 @@ body[data-screen="two"] .topbar { display: none; }
 }
 .sq.light { background: var(--sand); }
 .sq.dark { background: var(--wasser); }
-.sq.last::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: var(--last);
-}
+.sq.light.last { background: var(--last-hell); }
+.sq.dark.last { background: var(--last-dunkel); }
 .sq.check::before {
   content: '';
   position: absolute;
   inset: 0;
   background: radial-gradient(circle, rgba(214, 69, 61, 0.95) 0%, rgba(214, 69, 61, 0.65) 45%, rgba(214, 69, 61, 0) 75%);
 }
-.sq.selected { box-shadow: inset 0 0 0 5px var(--navy); }
+/* Auswahl: weißer Innenring + Navy-Rand – sichtbar auf hellen und dunklen Feldern */
+.sq.selected { box-shadow: inset 0 0 0 4px var(--navy), inset 0 0 0 8px var(--weiss); }
 .sq.selected .piece { scale: 1.06; }
 /* Tischmodus: schwarze Figuren für das Kind gegenüber aufrecht, keine Koordinaten */
 .board.table .sq[data-color="b"] .piece { rotate: 180deg; }
@@ -308,6 +311,8 @@ body[data-screen="two"] .topbar { display: none; }
   background: var(--ziel);
   pointer-events: none;
 }
+/* Auf dunklen Feldern etwas kräftiger, damit Punkt und Ring gleich gut zu sehen sind */
+.sq.dark { --ziel: rgba(11, 49, 85, 0.66); }
 .sq.target-capture::after {
   content: '';
   position: absolute;
@@ -335,8 +340,8 @@ body[data-screen="two"] .topbar { display: none; }
 }
 .coord-file { right: 4px; bottom: 3px; }
 .coord-rank { left: 4px; top: 4px; }
-.sq.light .coord { color: var(--wasser); }
-.sq.dark .coord { color: var(--sand); }
+.sq.light .coord { color: var(--welle); }
+.sq.dark .coord { color: var(--weiss); }
 
 /* „Geht nicht“: kurzes Wackeln */
 .sq.nudge .piece { animation: nudge 0.35s ease-in-out; }
@@ -544,13 +549,13 @@ body[data-screen="two"] .topbar { display: none; }
 }
 
 /* Tipp 1: Figur sanft hervorheben */
-.sq.hint { box-shadow: inset 0 0 0 5px var(--welle); }
+.sq.hint { box-shadow: inset 0 0 0 5px var(--hinweis); }
 .sq.hint::after {
   content: '';
   position: absolute;
   inset: 8%;
   border-radius: 50%;
-  border: 4px dashed var(--welle);
+  border: 4px dashed var(--hinweis);
   pointer-events: none;
 }
 

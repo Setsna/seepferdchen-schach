@@ -1,9 +1,10 @@
 // Start der App: Sprache, Navigation zwischen den Bildschirmen, Gestensperre.
-import { initLang, applyStatic, toggleLang } from './i18n.js?v=12';
-import { confirmDialog, isOpen } from './ui.js?v=12';
-import { TwoPlayerMode } from './modes/twoPlayer.js?v=12';
-import { VsComputerMode } from './modes/vsComputer.js?v=12';
-import { PuzzleMode } from './modes/puzzles.js?v=12';
+import { initLang, applyStatic, toggleLang } from './i18n.js?v=16';
+import { confirmDialog, isOpen } from './ui.js?v=16';
+import { refitBoards } from './board.js?v=16';
+import { TwoPlayerMode } from './modes/twoPlayer.js?v=16';
+import { VsComputerMode } from './modes/vsComputer.js?v=16';
+import { PuzzleMode } from './modes/puzzles.js?v=16';
 
 initLang();
 applyStatic();
@@ -27,6 +28,7 @@ function show(name) {
   for (const [key, el] of Object.entries(screens)) el.hidden = key !== name;
   homeBtn.hidden = name === 'start';
   document.body.dataset.screen = name;
+  refitBoards(); // Brettgröße sofort setzen, nicht erst nach dem ersten Bild
 }
 
 /** force: ohne Rückfrage. facing: Blickrichtung der Rückfrage im Tischmodus ('w' | 'b'). */

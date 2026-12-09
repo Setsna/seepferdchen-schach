@@ -1,6 +1,6 @@
 // Brett zeichnen und Eingabe (Tippen-Tippen). Kennt keine Schachregeln,
 // fragt sie über die übergebenen Funktionen ab.
-import { squareLabel, t } from './i18n.js?v=12';
+import { squareLabel, t } from './i18n.js?v=16';
 
 const FILES = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
 const PIECE_SRC = (p) => `./img/pieces/${p.color}${p.type.toUpperCase()}.svg`;
@@ -9,6 +9,11 @@ const PIECE_SRC = (p) => `./img/pieces/${p.color}${p.type.toUpperCase()}.svg`;
  * Hält das Brett quadratisch und so groß wie möglich innerhalb von `area`.
  * Per JS statt Container-Queries, damit es auch auf älteren iPads läuft.
  */
+const fitters = new Set();
+
+/** Alle Bretter sofort neu einpassen (z. B. direkt nach dem Einblenden eines Bildschirms, damit nichts aufblitzt) */
+export function refitBoards() { fitters.forEach((fn) => fn()); }
+
 export function fitBoard(area, boardEl) {
   const apply = () => {
     const r = area.getBoundingClientRect();
@@ -16,6 +21,7 @@ export function fitBoard(area, boardEl) {
     if (size > 0) boardEl.style.setProperty('--board-size', size + 'px');
   };
   new ResizeObserver(apply).observe(area);
+  fitters.add(apply);
   apply();
 }
 
@@ -44,7 +50,7 @@ export class Board {
   build() {
     this.el.innerHTML = '';
     this.el.classList.add('board');
-    this.el.setAttribute('role', 'grid');
+    this.el.setAttribute('role', 'group');
     for (let i = 0; i < 64; i++) {
       const sq = document.createElement('button');
       sq.type = 'button';
@@ -194,6 +200,6 @@ export class Board {
       cell.setAttribute('aria-label', squareLabel(square, piece));
       cell.setAttribute('aria-pressed', square === this.selected ? 'true' : 'false');
     }
-    this.el.setAttribute('aria-label', t('app.name'));
+    this.el.setAttribute('aria-label', t('board.label'));
   }
 }

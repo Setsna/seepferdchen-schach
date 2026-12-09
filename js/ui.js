@@ -5,7 +5,7 @@
 //   'w'    → normal (Weiß sitzt unten)
 //   'b'    → um 180° gedreht (Schwarz sitzt oben)
 //   'both' → zweimal: oben gedreht für Schwarz, unten normal für Weiß
-import { t, onLangChange } from './i18n.js?v=12';
+import { t, onLangChange } from './i18n.js?v=16';
 
 const layer = () => document.getElementById('overlay');
 let current = null; // { render, resolve }
@@ -56,11 +56,18 @@ function button(labelKey, value, cls = '') {
   return b;
 }
 
+let dialogCount = 0;
 function card(...children) {
   const box = document.createElement('div');
   box.className = 'dialog';
   box.setAttribute('role', 'dialog');
   box.setAttribute('aria-modal', 'true');
+  // Erste Zeile ist die Überschrift des Fensters (für VoiceOver)
+  const first = children[0];
+  if (first) {
+    first.id = first.id || `dialog-titel-${++dialogCount}`;
+    box.setAttribute('aria-labelledby', first.id);
+  }
   box.append(...children);
   return box;
 }

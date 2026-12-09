@@ -32,6 +32,7 @@ const TEXTS = {
     'turn.you': 'Du bist dran!',
     'status.check': 'Schach!',
     'status.mate': 'Schachmatt!',
+    'board.label': 'Schachbrett',
 
     'end.mateWhite': 'Schachmatt! Weiß gewinnt.',
     'end.mateBlack': 'Schachmatt! Schwarz gewinnt.',
@@ -121,6 +122,7 @@ const TEXTS = {
     'turn.you': 'Your turn!',
     'status.check': 'Check!',
     'status.mate': 'Checkmate!',
+    'board.label': 'Chessboard',
 
     'end.mateWhite': 'Checkmate! White wins.',
     'end.mateBlack': 'Checkmate! Black wins.',
