@@ -1,8 +1,9 @@
 // Start der App: Sprache, Navigation zwischen den Bildschirmen, Gestensperre.
-import { initLang, applyStatic, toggleLang } from './i18n.js?v=4';
-import { confirmDialog, isOpen } from './ui.js?v=4';
-import { TwoPlayerMode } from './modes/twoPlayer.js?v=4';
-import { VsComputerMode } from './modes/vsComputer.js?v=4';
+import { initLang, applyStatic, toggleLang } from './i18n.js?v=5';
+import { confirmDialog, isOpen } from './ui.js?v=5';
+import { TwoPlayerMode } from './modes/twoPlayer.js?v=5';
+import { VsComputerMode } from './modes/vsComputer.js?v=5';
+import { PuzzleMode } from './modes/puzzles.js?v=5';
 
 initLang();
 applyStatic();
@@ -12,11 +13,14 @@ const screens = {
   two: document.getElementById('screen-two'),
   computerSetup: document.getElementById('screen-computer-setup'),
   computer: document.getElementById('screen-computer'),
+  puzzleList: document.getElementById('screen-puzzle-list'),
+  puzzle: document.getElementById('screen-puzzle'),
 };
 const homeBtn = document.querySelector('.topbar [data-action="home"]');
 let currentMode = null;
 let twoPlayer = null;
 let vsComputer = null;
+let puzzles = null;
 
 function show(name) {
   for (const [key, el] of Object.entries(screens)) el.hidden = key !== name;
@@ -50,6 +54,12 @@ document.querySelector('[data-go="computer"]').addEventListener('click', () => {
   if (!vsComputer) vsComputer = new VsComputerMode(screens.computerSetup, screens.computer, { goHome, show });
   currentMode = vsComputer;
   vsComputer.openSetup();
+});
+
+document.querySelector('[data-go="puzzles"]').addEventListener('click', () => {
+  if (!puzzles) puzzles = new PuzzleMode(screens.puzzleList, screens.puzzle, { show, goHome });
+  currentMode = puzzles;
+  puzzles.openList();
 });
 
 // --- Gestensperre (Safari/iPadOS): kein Pinch-Zoom, kein Kontextmenü ---

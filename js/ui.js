@@ -5,7 +5,7 @@
 //   'w'    → normal (Weiß sitzt unten)
 //   'b'    → um 180° gedreht (Schwarz sitzt oben)
 //   'both' → zweimal: oben gedreht für Schwarz, unten normal für Weiß
-import { t, onLangChange } from './i18n.js?v=4';
+import { t, onLangChange } from './i18n.js?v=5';
 
 const layer = () => document.getElementById('overlay');
 let current = null; // { render, resolve }
@@ -126,6 +126,25 @@ export function showEnd(titleKey, textKey, facing = 'w') {
         button('btn.home', 'home', 'btn-secondary'),
         button('btn.newGame', 'new', 'btn-primary'),
       );
+      parts.push(row);
+      return card(...parts);
+    }, facing, resolve);
+  });
+}
+
+/**
+ * Allgemeines Fenster mit frei wählbaren Buttons.
+ * buttons: [{ key: 'btn.retry', value: 'retry', cls: 'btn-primary' }, …]
+ * Löst mit dem value des gedrückten Buttons auf.
+ */
+export function showDialog(titleKey, textKey, buttons, facing = 'w') {
+  return new Promise((resolve) => {
+    open(() => {
+      const parts = [para('dialog-title', titleKey)];
+      if (textKey) parts.push(para('dialog-text', textKey));
+      const row = document.createElement('div');
+      row.className = 'dialog-buttons';
+      row.append(...buttons.map((b) => button(b.key, b.value, b.cls || 'btn-secondary')));
       parts.push(row);
       return card(...parts);
     }, facing, resolve);

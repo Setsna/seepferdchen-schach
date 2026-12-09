@@ -2,8 +2,8 @@
 // Nachricht rein:  { id, fen, moves: [{from,to,promotion}], level }
 //   fen = Startstellung der Partie, moves = alle Züge seitdem (für Wiederholungserkennung)
 // Nachricht raus:  { id, move: {from,to,promotion} | null, info }
-import { Chess } from '../../vendor/chess.js?v=4';
-import { findBestMove } from './search.js?v=4';
+import { Chess } from '../../vendor/chess.js?v=5';
+import { findBestMove } from './search.js?v=5';
 
 self.onmessage = (e) => {
   const { id, fen, moves, level } = e.data;

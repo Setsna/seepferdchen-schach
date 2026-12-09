@@ -1,9 +1,9 @@
 // Modus „Gegen den Computer“: Auswahl (Stufe, Farbe) und Spiel.
 // Der Computer rechnet im Web Worker (js/engine/worker.js), damit nichts einfriert.
-import { Game } from '../game.js?v=4';
-import { Board, fitBoard } from '../board.js?v=4';
-import { t, onLangChange } from '../i18n.js?v=4';
-import { confirmDialog, choosePromotion, showEnd } from '../ui.js?v=4';
+import { Game } from '../game.js?v=5';
+import { Board, fitBoard } from '../board.js?v=5';
+import { t, onLangChange } from '../i18n.js?v=5';
+import { confirmDialog, choosePromotion, showEnd } from '../ui.js?v=5';
 
 const END_KEYS = {
   stalemate: 'end.stalemate',
@@ -139,7 +139,7 @@ export class VsComputerMode {
   getWorker() {
     if (this.worker) return this.worker;
     try {
-      this.worker = new Worker(new URL('../engine/worker.js?v=4', import.meta.url), { type: 'module' });
+      this.worker = new Worker(new URL('../engine/worker.js?v=5', import.meta.url), { type: 'module' });
       this.worker.onmessage = (e) => this.onEngineResult(e.data);
       this.worker.onerror = (e) => { console.error('[engine]', e.message); this.worker = null; this.fallbackThink(); };
     } catch (err) {
@@ -164,7 +164,7 @@ export class VsComputerMode {
   async fallbackThink(msg) {
     msg = msg || { id: this.thinkId, fen: this.game.startFen, moves: this.game.movesSinceStart(), level: this.level };
     // (bewusst in einer Zeile: dynamische Importe sollen nicht in der Vorlade-Liste landen)
-    const [{ Chess }, { findBestMove }] = await Promise.all([import('../../vendor/chess.js?v=4'), import('../engine/search.js?v=4')]);
+    const [{ Chess }, { findBestMove }] = await Promise.all([import('../../vendor/chess.js?v=5'), import('../engine/search.js?v=5')]);
     setTimeout(() => {
       const c = new Chess(msg.fen);
       msg.moves.forEach((m) => c.move(m));

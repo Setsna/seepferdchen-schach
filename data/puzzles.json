@@ -1,0 +1,93 @@
+[
+  {
+    "id": "m1-001",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1",
+    "solution": ["a1a8"],
+    "hintSquare": "a1",
+    "hint": {
+      "de": "Dein Turm kann bis ganz nach hinten fahren. Die Bauern sperren den König ein.",
+      "en": "Your rook can go all the way to the back. The pawns trap the king."
+    },
+    "source": "eigen"
+  },
+  {
+    "id": "m1-002",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "7k/4Q3/6K1/8/8/8/8/8 w - - 0 1",
+    "solution": ["e7h7"],
+    "hintSquare": "e7",
+    "hint": {
+      "de": "Deine Dame darf ganz nah an den König. Dein König passt auf sie auf.",
+      "en": "Your queen may go right next to the king. Your king protects her."
+    },
+    "source": "eigen"
+  },
+  {
+    "id": "m1-003",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "r5k1/8/8/8/8/8/5PPP/6K1 b - - 0 1",
+    "solution": ["a8a1"],
+    "hintSquare": "a8",
+    "hint": {
+      "de": "Der weiße König steht hinter seinen Bauern fest. Wer kann die erste Reihe erreichen?",
+      "en": "The white king is stuck behind his pawns. Who can reach the first row?"
+    },
+    "source": "eigen"
+  },
+  {
+    "id": "m1-004",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "6rk/6pp/8/6N1/8/8/8/K7 w - - 0 1",
+    "solution": ["g5f7"],
+    "hintSquare": "g5",
+    "hint": {
+      "de": "Der König ist von seinen eigenen Figuren umzingelt. Der Springer kann über alles springen.",
+      "en": "The king is surrounded by his own pieces. The knight can jump over everything."
+    },
+    "source": "eigen"
+  },
+  {
+    "id": "m1-005",
+    "level": 1,
+    "mateIn": 1,
+    "fen": "k7/p7/8/8/8/7B/8/1R2K3 w - - 0 1",
+    "solution": ["h3g2"],
+    "hintSquare": "h3",
+    "hint": {
+      "de": "Dein Turm bewacht schon die b-Linie. Jetzt fehlt nur noch ein Schach auf der langen Diagonale.",
+      "en": "Your rook already guards the b-file. Now you only need a check on the long diagonal."
+    },
+    "source": "eigen"
+  },
+  {
+    "id": "m2-001",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "7k/8/8/8/8/8/R7/1R4K1 w - - 0 1",
+    "solution": ["b1b7", "h8g8", "a2a8"],
+    "hintSquare": "b1",
+    "hint": {
+      "de": "Treppe: Ein Turm sperrt eine Reihe ab, der andere gibt danach Matt.",
+      "en": "Ladder: one rook blocks a row, then the other one gives checkmate."
+    },
+    "source": "eigen"
+  },
+  {
+    "id": "m2-002",
+    "level": 2,
+    "mateIn": 2,
+    "fen": "1r4k1/r7/8/8/8/8/8/7K b - - 0 1",
+    "solution": ["b8b2", "h1g1", "a7a1"],
+    "hintSquare": "b8",
+    "hint": {
+      "de": "Treppe: Sperr zuerst die zweite Reihe ab. Dann kommt der andere Turm.",
+      "en": "Ladder: first block the second row. Then the other rook comes."
+    },
+    "source": "eigen"
+  }
+]

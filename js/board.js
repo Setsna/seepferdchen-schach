@@ -1,6 +1,6 @@
 // Brett zeichnen und Eingabe (Tippen-Tippen). Kennt keine Schachregeln,
 // fragt sie über die übergebenen Funktionen ab.
-import { squareLabel, t } from './i18n.js?v=4';
+import { squareLabel, t } from './i18n.js?v=5';
 
 const FILES = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
 const PIECE_SRC = (p) => `./img/pieces/${p.color}${p.type.toUpperCase()}.svg`;
@@ -109,6 +109,8 @@ export class Board {
 
   setLastMove(move) { this.lastMove = move ? { from: move.from, to: move.to } : null; }
   setCheck(square) { this.checkSquare = square; }
+  /** Tipp: Feld sanft hervorheben (null = aus) */
+  setHint(square) { this.hintSquare = square; }
   setLocked(v) { this.locked = v; if (v) this.clearSelection(); }
 
   clearSelection() {
@@ -188,6 +190,7 @@ export class Board {
       cell.classList.toggle('target-capture', !!target && !!target.captured);
       cell.classList.toggle('last', !!this.lastMove && (square === this.lastMove.from || square === this.lastMove.to));
       cell.classList.toggle('check', square === this.checkSquare);
+      cell.classList.toggle('hint', square === this.hintSquare);
       cell.setAttribute('aria-label', squareLabel(square, piece));
       cell.setAttribute('aria-pressed', square === this.selected ? 'true' : 'false');
     }
