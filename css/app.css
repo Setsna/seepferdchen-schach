@@ -471,5 +471,8 @@ body[data-screen="two"] .topbar { display: none; }
 /* ---------- Koordinaten im Tischmodus: doppelt (unten/links für Weiß, oben/rechts gedreht für Schwarz) ---------- */
 .coord-file-top, .coord-rank-right { display: none; rotate: 180deg; }
 .board.table .coord { display: block; }
-.board.table .coord-file-top { left: 4px; top: 3px; right: auto; bottom: auto; }
+/* Ecken so verteilt, dass sich in a8 und h1 nichts überlagert:
+   Weiß: Buchstabe unten links, Zahl oben links. Schwarz (gedreht): Buchstabe oben rechts, Zahl unten rechts. */
+.board.table .coord-file { left: 4px; right: auto; bottom: 3px; }
+.board.table .coord-file-top { right: 4px; top: 3px; left: auto; bottom: auto; }
 .board.table .coord-rank-right { right: 4px; bottom: 4px; left: auto; top: auto; }
