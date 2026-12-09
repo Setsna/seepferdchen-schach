@@ -567,3 +567,80 @@ body[data-screen="two"] .topbar { display: none; }
   padding: 4px 4px 24px;
 }
 .puzzle-scroll .puzzle-grid { width: 100%; margin-top: 0; }
+
+/* ---------- Startseite: Links unten ---------- */
+.start-links { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
+.link-btn {
+  font: inherit;
+  font-size: 18px;
+  color: var(--navy);
+  background: rgba(255, 255, 255, 0.6);
+  border: 0;
+  border-radius: 999px;
+  min-height: 48px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.link-btn:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+
+/* ---------- Infoseite (in der App) ---------- */
+.screen-info { display: flex; justify-content: center; padding: 8px 16px 16px; min-height: 0; }
+.info-scroll {
+  width: min(100%, 760px);
+  max-height: 100%;
+  align-self: flex-start;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.info {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 24px;
+  padding: 24px 28px;
+  font-size: 19px;
+  line-height: 1.45;
+}
+.info h1 { margin: 0 0 8px; font-size: 30px; }
+.info h2 { margin: 22px 0 6px; font-size: 22px; }
+.info p, .info ul { margin: 0; }
+.info li { margin: 4px 0; }
+.info-links { display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 24px !important; }
+.info a, .doc a { color: var(--welle); font-weight: 700; }
+
+/* ---------- Eigenständige Textseiten (Datenschutz, Impressum): normal scrollbar ---------- */
+body.doc-page {
+  position: static;
+  display: block;
+  overflow: auto;
+  height: auto;
+  min-height: 100%;
+  touch-action: auto;
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+  background-attachment: fixed;
+}
+html:has(body.doc-page) { overflow: auto; height: auto; }
+.doc {
+  display: block;          /* main ist in der App ein Flex-Container – hier normaler Textfluss */
+  max-width: 760px;
+  margin: 24px auto;
+  padding: 28px 32px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 24px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.doc-brand { margin: 0; font-weight: 700; color: var(--welle); }
+.doc h1 { margin: 4px 0 4px; font-size: 32px; }
+.doc h2 { margin: 26px 0 6px; font-size: 22px; }
+.doc-meta { margin-top: 0; color: var(--navy-weich); }
+.doc-kids { background: var(--sand); border-radius: 18px; padding: 4px 20px 12px; margin-top: 16px; }
+.doc hr { border: 0; border-top: 2px solid rgba(11, 49, 85, 0.15); margin: 32px 0; }
+.doc-links { margin-top: 32px; }

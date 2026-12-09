@@ -9,21 +9,21 @@
   <title>Seepferdchen-Schach</title>
   <link rel="preload" href="fonts/andika-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/andika-bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/app.css?v=9">
+  <link rel="stylesheet" href="css/app.css?v=12">
   <!-- Vorlade-Liste: das Start-Modul und jedes Modul, das es direkt oder indirekt importiert.
        Adresse genau wie in der Import-Zeile, auch ?v=N. Kommt ein Import dazu oder fällt einer weg: hier mit ändern.
        Prüfen (im Projektordner): py ..\Ladezeiten\tools\vorladeliste.py pruefen repo -->
-  <link rel="modulepreload" href="js/main.js?v=9">
-  <link rel="modulepreload" href="js/i18n.js?v=9">
-  <link rel="modulepreload" href="js/ui.js?v=9">
-  <link rel="modulepreload" href="js/modes/twoPlayer.js?v=9">
-  <link rel="modulepreload" href="js/modes/vsComputer.js?v=9">
-  <link rel="modulepreload" href="js/modes/puzzles.js?v=9">
-  <link rel="modulepreload" href="js/engine/mate.js?v=9">
-  <link rel="modulepreload" href="js/game.js?v=9">
-  <link rel="modulepreload" href="js/board.js?v=9">
-  <link rel="modulepreload" href="vendor/chess.js?v=9">
-  <script type="module" src="js/main.js?v=9"></script>
+  <link rel="modulepreload" href="js/main.js?v=12">
+  <link rel="modulepreload" href="js/i18n.js?v=12">
+  <link rel="modulepreload" href="js/ui.js?v=12">
+  <link rel="modulepreload" href="js/modes/twoPlayer.js?v=12">
+  <link rel="modulepreload" href="js/modes/vsComputer.js?v=12">
+  <link rel="modulepreload" href="js/modes/puzzles.js?v=12">
+  <link rel="modulepreload" href="js/engine/mate.js?v=12">
+  <link rel="modulepreload" href="js/game.js?v=12">
+  <link rel="modulepreload" href="js/board.js?v=12">
+  <link rel="modulepreload" href="vendor/chess.js?v=12">
+  <script type="module" src="js/main.js?v=12"></script>
 </head>
 <body data-screen="start">
   <header class="topbar">
@@ -54,6 +54,37 @@
           <span class="tile-title" data-i18n="menu.puzzles">Rätsel</span>
           <span class="tile-sub" data-i18n="menu.puzzles.sub"></span>
         </button>
+      </div>
+      <nav class="start-links">
+        <button type="button" class="link-btn" data-go="info" data-i18n="start.info">Für Eltern &amp; Lehrkräfte</button>
+        <a class="link-btn" href="https://lernlagune.de/" data-i18n="link.lernlagune">Zur Lernlagune</a>
+      </nav>
+    </section>
+
+    <!-- Für Eltern & Lehrkräfte -->
+    <section id="screen-info" class="screen screen-info" hidden>
+      <div class="info-scroll scroll-y">
+        <article class="info">
+          <h1 data-i18n="info.title">Für Eltern &amp; Lehrkräfte</h1>
+          <h2 data-i18n="info.whatTitle"></h2>
+          <p data-i18n="info.what"></p>
+          <h2 data-i18n="info.privacyTitle"></h2>
+          <p data-i18n="info.privacy"></p>
+          <h2 data-i18n="info.sourcesTitle"></h2>
+          <ul>
+            <li data-i18n="info.src.rules"></li>
+            <li data-i18n="info.src.pieces"></li>
+            <li data-i18n="info.src.puzzles"></li>
+            <li data-i18n="info.src.font"></li>
+            <li data-i18n="info.src.own"></li>
+          </ul>
+          <p class="info-links">
+            <a href="datenschutz.html" data-i18n="info.link.privacy">Datenschutzerklärung</a>
+            <a href="impressum.html" data-i18n="info.link.imprint">Impressum</a>
+            <a href="https://github.com/Setsna/seepferdchen-schach/blob/main/LICENSES.md" target="_blank" rel="noopener" data-i18n="info.link.licenses">Alle Lizenzen</a>
+            <a href="https://lernlagune.de/" data-i18n="link.lernlagune">Zur Lernlagune</a>
+          </p>
+        </article>
       </div>
     </section>
 

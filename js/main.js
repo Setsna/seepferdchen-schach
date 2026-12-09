@@ -1,9 +1,9 @@
 // Start der App: Sprache, Navigation zwischen den Bildschirmen, Gestensperre.
-import { initLang, applyStatic, toggleLang } from './i18n.js?v=9';
-import { confirmDialog, isOpen } from './ui.js?v=9';
-import { TwoPlayerMode } from './modes/twoPlayer.js?v=9';
-import { VsComputerMode } from './modes/vsComputer.js?v=9';
-import { PuzzleMode } from './modes/puzzles.js?v=9';
+import { initLang, applyStatic, toggleLang } from './i18n.js?v=12';
+import { confirmDialog, isOpen } from './ui.js?v=12';
+import { TwoPlayerMode } from './modes/twoPlayer.js?v=12';
+import { VsComputerMode } from './modes/vsComputer.js?v=12';
+import { PuzzleMode } from './modes/puzzles.js?v=12';
 
 initLang();
 applyStatic();
@@ -15,6 +15,7 @@ const screens = {
   computer: document.getElementById('screen-computer'),
   puzzleList: document.getElementById('screen-puzzle-list'),
   puzzle: document.getElementById('screen-puzzle'),
+  info: document.getElementById('screen-info'),
 };
 const homeBtn = document.querySelector('.topbar [data-action="home"]');
 let currentMode = null;
@@ -60,6 +61,12 @@ document.querySelector('[data-go="puzzles"]').addEventListener('click', () => {
   if (!puzzles) puzzles = new PuzzleMode(screens.puzzleList, screens.puzzle, { show, goHome });
   currentMode = puzzles;
   puzzles.openList();
+});
+
+document.querySelector('[data-go="info"]').addEventListener('click', () => {
+  currentMode = null;
+  screens.info.querySelector('.info-scroll').scrollTop = 0;
+  show('info');
 });
 
 // --- Gestensperre (Safari/iPadOS): kein Pinch-Zoom, kein Kontextmenü ---

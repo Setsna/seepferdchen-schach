@@ -2,11 +2,11 @@
 // Jedes erzwungene Matt zählt (nicht nur die hinterlegte Lösung). Gegnerzüge = zäheste Verteidigung.
 // Rückmeldung (Entscheidung 09.12.2026): Matt in 1 sofort; ab Matt in 2 wird bis zum Zuglimit weitergespielt.
 // Gelöste Rätsel werden nur im Arbeitsspeicher markiert (Neuladen = alles wieder offen).
-import { Game } from '../game.js?v=9';
-import { Board, fitBoard } from '../board.js?v=9';
-import { t, getLang, onLangChange } from '../i18n.js?v=9';
-import { choosePromotion, showDialog } from '../ui.js?v=9';
-import { bestDefense, findForcedMate } from '../engine/mate.js?v=9';
+import { Game } from '../game.js?v=12';
+import { Board, fitBoard } from '../board.js?v=12';
+import { t, getLang, onLangChange } from '../i18n.js?v=12';
+import { choosePromotion, showDialog } from '../ui.js?v=12';
+import { bestDefense, findForcedMate } from '../engine/mate.js?v=12';
 
 const REPLY_MS = 700;     // Gegnerzug nicht blitzartig
 const SOLUTION_MS = 1000; // Tempo beim Vorspielen der Lösung
@@ -73,7 +73,7 @@ export class PuzzleMode {
   async load() {
     if (this.puzzles) return;
     try {
-      const res = await fetch('./data/puzzles.json?v=9');
+      const res = await fetch('./data/puzzles.json?v=12');
       this.puzzles = await res.json();
     } catch (err) {
       console.error('[rätsel] Laden fehlgeschlagen', err);
